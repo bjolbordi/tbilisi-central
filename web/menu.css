@@ -1,0 +1,175 @@
+/* The menu in the forms that take the whole window: the tower, the canopy and the line
+   (src/features/menu/forms/). The side-panel form is drawn by the design files.
+
+   One accent, the yellow of the mark, used as light: it runs along edges and falls on the ground. */
+
+#panel[data-look]{--night:#071323;--stone:#2d4c6f;--shade:#183250;--glow:#ffda61a6;width:100%;background:var(--night);overflow-x:hidden}
+#panel[data-look][open]{animation:menuIn .3s ease-out both}
+@keyframes menuIn{from{opacity:0}}
+[data-look] #sheet{display:flex;flex-direction:column;padding:0 max(var(--pad),env(safe-area-inset-right)) 0 max(var(--pad),env(safe-area-inset-left));background:linear-gradient(#050e1c,#0b1e38 48%,#214469)}
+
+/* title bar: the mark and the close button stand where the mark and the menu button stand on the page */
+#panel[data-look] .bar{position:relative;flex:none;gap:12px;margin:0;padding:3.7vh 0 min(3vh,24px);background:none;border:0}
+[data-look] .bar h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[data-look] .bar .brand{display:flex;align-items:center}
+[data-look] .bar .round{margin:0;width:auto;padding:0 22px 0 17px;gap:9px;font-size:15px;font-weight:600;background:#fff9e8;border-color:#fff9e8;color:var(--deep)}
+[data-look] .bar .round:hover{background:var(--mint);border-color:var(--mint);color:var(--deep)}
+[data-look] .bar .round svg{width:20px;height:20px;stroke-width:2}
+
+/* the ground */
+[data-look] .panelFoot{position:relative;flex:none;margin:0 calc(-1*var(--pad));padding:12px max(var(--pad),env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(var(--pad),env(safe-area-inset-left));background:radial-gradient(40% 130% at 50% 0,#ffda6130,transparent) var(--night);border-top:1px solid #ffda6180;gap:6px 18px}
+
+/* shared by the forms */
+[data-look] [data-entry]{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+[data-look] [data-entry] img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;border-radius:0;object-fit:cover}
+[data-look] [data-entry] b{display:block;font-weight:700;letter-spacing:-.03em;line-height:1.25}
+[data-look] [data-entry] em{font-size:clamp(13px,1.55vh,17px);line-height:1.5;color:#c8d6e6}
+[data-look] [data-entry]:focus-visible{outline:none;box-shadow:none}
+#panel[data-look] .tourBtn{margin:0;width:auto}
+
+/* trying the forms, in preview mode only */
+.formPicker{display:flex;gap:2px;margin-left:auto;padding:4px;border:1px solid var(--line);border-radius:40px;background:#0b1e3899}
+.formPicker button{min-height:40px;padding:0 15px 0 11px;gap:8px;border-radius:30px;font-size:13px;font-weight:600;color:#c8d6e6}
+.formPicker svg{width:20px;height:18px;fill:currentColor}
+.formPicker button:hover{color:#fff}
+.formPicker button[aria-pressed=true]{background:#ffda6122;color:var(--mint)}
+.formPicker+.round{margin-left:0}
+[data-look] .formPicker{margin-right:auto}
+@media(min-width:1001px){[data-look] .formPicker{position:absolute;left:50%;margin:0;transform:translateX(-50%)}}
+@media(max-width:1000px){
+ .formPicker button{width:38px;min-height:38px;padding:0}
+ .formPicker span{display:none}
+}
+@media(max-width:560px){
+ [data-look] .bar:has(.formPicker) .round{width:46px;height:46px;padding:0}
+ [data-look] .bar:has(.formPicker) .round span{display:none}
+ .formPicker button{width:34px;min-height:34px}
+ [data-look] .bar{gap:8px}
+}
+@media(max-width:400px){[data-look] .bar:has(.formPicker) .brand span{display:none}}
+
+/* ------------------------------------------------------------------ tower */
+.tower{flex:1;display:flex;flex-direction:column;align-items:center;width:min(max(1180px,68vw),1500px,100%);margin:0 auto;--slot:11px;--lean:17%;--tuck:8%}
+.storeys{flex:4 1 0;display:flex;flex-direction:column;width:100%;clip-path:polygon(var(--lean) 0,calc(100% - var(--lean)) 0,100% 100%,0 100%)}
+/* From the top layer down: the strip of windows along the foot of the storey (the frames between
+   them, the few with a light on, others on each storey, and the dark ones), then the joints of the
+   stone cladding and the stone. */
+.storey{flex:1 1 0;width:100%;min-height:58px;padding:0 20% var(--slot);text-align:center;transition:flex-grow .5s var(--ease);animation:storeyIn .55s calc(var(--i)*55ms) var(--ease) both;
+ background:
+  repeating-linear-gradient(90deg,transparent 0 12px,#0b1c31 0 16px) 0 100%/3360px var(--slot) repeat-x,
+  repeating-linear-gradient(90deg,transparent 0 96px,#ffd873e6 0 112px,transparent 0 336px) calc(var(--i)*-144px) 100%/3360px var(--slot) repeat-x,
+  repeating-linear-gradient(90deg,transparent 0 192px,#ffd8738c 0 224px,transparent 0 480px) calc(var(--i)*-208px) 100%/3360px var(--slot) repeat-x,
+  linear-gradient(#24466a,#24466a) 0 100%/100% var(--slot) no-repeat,
+  repeating-linear-gradient(90deg,transparent 0 117px,#071b3340 0 118px),
+  linear-gradient(var(--stone),var(--shade) calc(100% - var(--slot)))}
+[data-look=tower] [data-entry] img{height:calc(100% - var(--slot))}
+.storey.broad{--slot:0px;background:repeating-linear-gradient(90deg,transparent 0 117px,#071b3340 0 118px),linear-gradient(#274565,#10263f);clip-path:polygon(0 0,100% 0,calc(100% - var(--tuck)) 100%,var(--tuck) 100%)}
+@keyframes storeyIn{from{opacity:0;transform:translateY(-26px)}}
+/* the line of light on the upper edge */
+.storey:before{content:"";position:absolute;z-index:2;inset:0 0 auto;height:2px;background:var(--mint);transition:box-shadow .3s,height .3s;animation:lightUp .7s calc(260ms + var(--i)*70ms) var(--ease) both}
+@keyframes lightUp{from{transform:scaleX(0)}}
+.storey img{opacity:0;transform:scale(1.06);transition:opacity .45s,transform .9s var(--ease)}
+.storey:after{content:"";position:absolute;inset:0 0 var(--slot);z-index:-1;opacity:0;transition:opacity .45s;background:radial-gradient(42% 130% at 50% 50%,#071323e8 20%,#07132340)}
+.storey b{font-size:clamp(20px,3.4vh,34px)}
+.storey>span{transition:transform .5s var(--ease)}
+.storey:focus-visible{box-shadow:inset 0 -4px #fff}
+.storey:focus-visible:before{height:5px;background:#fff}
+#panel .column{flex:none;width:clamp(168px,17%,220px);height:clamp(64px,11vh,108px);min-height:0}
+i.column{background:linear-gradient(#274565,#10263f)}
+#panel .tourBtn.column{border:0;border-radius:0;padding:0 12px;box-shadow:0 0 70px #ffda614d;animation:storeyIn .5s .34s var(--ease) both}
+@media(hover:hover){
+ .storeys:has(.on){flex-grow:5}
+ .storey.on{flex-grow:2.1}
+ .storey.on:before{box-shadow:0 0 20px 4px var(--glow)}
+ .storey.on img{opacity:1;transform:none}
+ .storey.on:after{opacity:1}
+ .storey.on>span{transform:scale(1.18)}
+}
+/* no pointer to follow: every storey shows a little of its photo */
+@media(hover:none){.storey img{opacity:.3;transform:none}}
+@media(max-width:740px){.tower{--lean:14%;--tuck:9%}.storey{min-height:66px;padding:0 12% var(--slot)}}
+/* a low window: the name and the line under it stand side by side */
+@media(max-height:700px) and (min-width:741px){.storey>span{display:flex;align-items:baseline;justify-content:center;gap:14px}.storey{min-height:46px}.storey b{font-size:22px}.tower{--slot:9px}}
+
+/* ----------------------------------------------------------------- canopy */
+.canopy{flex:1;display:flex;gap:18px;min-height:380px;margin-bottom:0;position:relative}
+/* the lit edge the ribs hang from runs across the whole window, over the ribs as they come down */
+#panel[data-look=canopy] .bar{background:linear-gradient(#050e1c,#07152a);margin-inline:calc(-1*var(--pad));padding-inline:max(var(--pad),env(safe-area-inset-left),env(safe-area-inset-right))}
+[data-look=canopy] .bar:after{content:"";position:absolute;inset:auto 0 0;height:2px;background:var(--mint);box-shadow:0 0 22px 2px var(--glow);animation:lightUp .8s .1s var(--ease) both}
+#panel .rib{flex:1 1 0;min-width:0;flex-direction:column;align-items:flex-start;justify-content:flex-end;margin-bottom:13vh;padding:26px 24px 40px;text-align:left;border:0;border-radius:0 0 30px 30px;background:linear-gradient(#122a46,var(--stone) 62%,#1d3a5a);transition:flex-grow .55s var(--ease),margin-bottom .55s var(--ease);animation:ribIn .7s calc(var(--i)*60ms) var(--ease) both}
+@keyframes ribIn{from{transform:translateY(-70%);opacity:0}}
+#panel .rib.fromLeft{border-bottom-left-radius:84px 170px;padding-left:44px}
+#panel .rib.fromRight{border-bottom-right-radius:84px 150px}
+.rib img{opacity:.26;transition:opacity .45s}
+.rib:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 40%,#081527e6)}
+.rib b{font-size:clamp(20px,1.8vw,32px)}
+/* two lines are kept for the text, so the names stand in one row */
+.rib em{min-height:3em}
+#panel .rib.on{flex-grow:2.4;margin-bottom:4vh}
+.rib.on img{opacity:1}
+.rib:focus-visible{box-shadow:inset 0 0 0 4px #fff}
+#panel .tourBtn.rib{flex-grow:.72;min-width:118px;background:linear-gradient(#ffc322,#ffd139 47%,#ffec93);align-items:center;gap:10px;padding:20px 12px 34px;box-shadow:0 0 70px #ffda6133}
+#panel .tourBtn.rib.fromRight{border-bottom-right-radius:60px 96px;padding:20px 14px 46px}
+#panel .tourBtn.rib span{border:0;padding:0;white-space:nowrap}
+/* no room for a row of tall ribs: they hang in two rows of three, on phones in three rows of two */
+@media(max-width:1100px){
+ .canopy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding-bottom:22px;min-height:0}
+ #panel .rib,#panel .rib.on{margin:0;min-height:124px;padding:18px 18px 22px;border-radius:0 0 20px 20px}
+ #panel .rib:nth-child(3n+1){border-bottom-left-radius:54px 92px;padding-left:34px}
+ #panel .rib:nth-child(3n){border-bottom-right-radius:54px 92px}
+ .rib:after{background:linear-gradient(transparent 12%,#081527f2 88%)}
+ .rib em{min-height:0}
+ .rib b{font-size:clamp(20px,2.4vw,26px)}
+}
+@media(max-width:600px){
+ .canopy{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ #panel .rib:nth-child(n){padding:16px 14px 20px;border-radius:0 0 14px 14px}
+ #panel .rib:nth-child(odd){border-bottom-left-radius:44px 74px;padding-left:30px}
+ #panel .rib:nth-child(even){border-bottom-right-radius:44px 74px}
+}
+@media(hover:none){.rib img,.rib.on img{opacity:.75}}
+@media(hover:none) and (min-width:1101px){#panel .rib.on{flex-grow:1;margin-bottom:13vh}}
+
+/* ------------------------------------------------------------------- line */
+.journey{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);gap:5vw;align-items:stretch;padding-bottom:3.5vh}
+.stops{position:relative;min-width:0;display:flex;flex-direction:column}
+.track{position:absolute;left:0;top:0;width:88px;height:100%;overflow:visible;fill:none;stroke:var(--mint);stroke-linejoin:round}
+.track polyline{stroke-width:7;vector-effect:non-scaling-stroke}
+.stop{position:relative;flex:1 1 0;min-height:52px;justify-content:flex-start;padding:0 0 0 calc(var(--x) + 50px);text-align:left;animation:stopIn .5s calc(120ms + var(--i)*60ms) var(--ease) both}
+#panel[data-look] .stop{overflow:visible}
+@keyframes stopIn{from{opacity:0;transform:translateX(-18px)}}
+.stop:before{content:"";box-sizing:border-box;position:absolute;left:calc(var(--x) - 11px);top:50%;width:22px;height:22px;margin-top:-11px;border:5px solid var(--mint);border-radius:50%;background:var(--night)}
+.stop b{font-size:clamp(28px,5.8vh,62px);color:#ffffffa6;transition:color .3s}
+.stop.on b,.stop:hover b{color:#fff}
+#panel[data-look] .stop img{display:none}
+.stop:focus-visible b{text-decoration:underline;text-decoration-color:var(--mint);text-decoration-thickness:4px;text-underline-offset:8px}
+.terminus{display:flex;align-items:center}
+.terminus .tourBtn{flex:none}
+.stop .tourBtn{white-space:nowrap}
+.train svg{width:26px;height:26px}
+.train{position:absolute;left:calc(var(--x) - 24px);top:calc((var(--i) + .5)*100%/var(--count));width:48px;height:48px;margin-top:-24px;display:grid;place-items:center;border-radius:14px;background:#fff9e8;color:var(--deep);box-shadow:0 0 0 6px #0b1e38,0 0 34px 6px var(--glow);transition:left .5s var(--ease),top .5s var(--ease)}
+.window{position:relative;overflow:hidden;border-radius:46px;border:10px solid #16304d;outline:2px solid #ffda6166;box-shadow:inset 0 0 0 2px #071323,0 30px 80px #0006}
+.passing{display:flex;height:100%;transition:transform .85s var(--ease)}
+.passing>div{flex:none;width:100%;height:100%}
+.passing img{width:100%;height:100%;object-fit:cover;border-radius:0}
+.window:after{content:"";position:absolute;inset:0;border-radius:36px;background:linear-gradient(112deg,#ffffff24 0 14%,transparent 14.2% 20%,#ffffff14 20.200% 26%,transparent 26.200%);box-shadow:inset 0 0 0 3px #071323,inset 0 18px 40px #0008}
+@media(max-width:830px){
+ .journey{display:flex;padding-bottom:14px}
+ .stops{flex:1}
+ .window{display:none}
+ .stop{min-height:80px;padding-right:104px}
+ .stop b{font-size:25px;color:#fff}
+ #panel[data-look] .stop img{display:block;left:auto;right:0;top:50%;width:88px;height:62px;margin-top:-31px;border-radius:16px;border:3px solid #16304d}
+ .train{display:none}
+}
+@media(max-width:360px){
+ .stop{min-height:66px;padding-right:80px}
+ #panel .stop b{font-size:19px}
+ .stop em{display:none}
+ .stop .tourBtn{min-height:52px;padding:4px 14px 4px 8px;gap:9px;font-size:16px}
+ #panel[data-look] .stop img{width:68px;height:48px;margin-top:-24px}
+}
+@media(max-height:700px){.stop b{font-size:22px}#panel .stop .tourBtn{min-height:46px;padding-block:0}}
+
+/* Colours chosen by the visitor's system: photos and light are gone, the outlines stay. */
+@media(forced-colors:active){[data-look] [data-entry],.formPicker [aria-pressed=true]{border:1px solid ButtonText}[data-look] [data-entry] img{display:none}}

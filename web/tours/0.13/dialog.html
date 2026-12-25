@@ -1,0 +1,10 @@
+<!-- 3D tour 0.13. Written by tools/import-tour.mjs from landing-v13/index.html: the tour's own markup,
+     with the words the site has in both languages put in as {{t.…}}. The scripts are the tour's, unchanged. -->
+<link rel="stylesheet" href="/static/tours/0.13/mapped.css?v={{v}}"><link rel="stylesheet" href="/static/tours/0.13/tour-ui.css?v={{v}}">
+<dialog id="tour" aria-label="{{t.tour.title}}">
+<div id="veil" hidden></div><canvas tabindex="0" aria-label="{{t.tour.canvas}}"></canvas>
+<div class="hud"><button class="round" data-exit aria-label="{{t.ui.close}}" data-icon="x"></button><div><b id="zone" aria-live="polite"></b><br><span>{{t.tour.badge}}</span></div><button class="round" data-help data-icon="info" aria-label="{{t.tour.controls}}"></button></div>
+<button id="mapToggle" aria-expanded="false" aria-controls="routes"><svg class="icon" aria-hidden="true"><use href="#i-fold"/></svg>{{t.tour.spaces}}</button><div id="routes" role="dialog" aria-label="{{t.tour.spaces}}" hidden></div><div id="guide" role="dialog" aria-label="ტურის მართვა" hidden></div>
+<button id="mini" hidden aria-label="სართულის რუკა"></button><div id="choices" role="dialog" aria-label="დანიშნულების არჩევა" hidden></div><div id="stick"><i></i></div><button id="otherRide" hidden></button><button id="advance"></button>
+<button id="alta" aria-label="ალტა"><span>alta</span></button><button id="detail" hidden></button><div id="stops" role="group" aria-label="ტურის გაჩერებები"></div></dialog>
+<script defer src="/static/textures.js?v={{v}}"></script><script defer src="/static/materials.js?v={{v}}"></script><script defer src="/static/square.js?v={{v}}"></script><script defer src="/static/architecture.js?v={{v}}"></script><script defer src="/static/tours/0.13/plan.js?v={{v}}"></script><script defer src="/static/tours/0.13/signs.js?v={{v}}"></script><script defer src="/static/tours/0.13/model.js?v={{v}}"></script><script defer src="/static/tours/0.13/tour-ui.js?v={{v}}"></script><script defer src="/static/tours/0.13/tour.js?v={{v}}"></script>

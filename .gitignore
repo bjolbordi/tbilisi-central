@@ -1,0 +1,12 @@
+# the database, uploaded files and anything else made at run time
+/data/
+/demo-data*/
+*.sqlite
+*.sqlite-*
+# local settings and secrets, if any are ever added
+.env
+.env.*
+# noise
+*.log
+.DS_Store
+node_modules/

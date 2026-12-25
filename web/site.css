@@ -1,0 +1,28 @@
+/* Additions made when the landing was joined to the admin. The design files (style.css, finish.css,
+   gold.css) are unchanged apart from one image path. */
+
+/* language switch: a round button in the header on wide screens, a link in the menu everywhere */
+header .lang{justify-content:center;font-size:12px;font-weight:700;letter-spacing:.04em}
+header .lang:hover{background:var(--mint);color:var(--deep,#0a1b33);transform:translateY(-2px)}
+.panelFoot .langLink{gap:8px;font-weight:600}
+@media(max-width:700px),(max-aspect-ratio:13/10){header .lang{display:none}}
+
+/* a notice written in the admin, shown inside the panel it belongs to */
+#panel .notice{padding:14px 16px;border-radius:14px;background:#ffda6118;border:1px solid #ffda6155}
+#panel .notice small{display:block;margin-top:6px;opacity:.75;font-size:12px}
+
+/* the page without script, and the "not found" page: plain readable text */
+.nojs{position:relative;z-index:6;max-width:760px;margin:0 auto;padding:max(15vh,110px) 6vw 60px;line-height:1.6}
+.nojs h1{font-size:clamp(28px,5vw,44px);margin:18px 0 10px}
+.nojs h2{font-size:22px;margin:22px 0 6px}
+.nojs p,.nojs ul{margin:0 0 12px}
+.nojs a{display:inline;text-decoration:underline;text-underline-offset:3px}
+.nojs img{max-width:100%;height:auto;border-radius:12px}
+.nojs figure{margin:0 0 18px}
+.notfound{padding-top:22vh}
+
+/* A shop with no logo on record: its initials, in the ink of the page, on the same white tile. */
+.logo .mono{font:800 17px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;color:#14233f}
+
+/* The page is drawn by React into #root; the box itself takes no part in the layout. */
+#root{display:contents}

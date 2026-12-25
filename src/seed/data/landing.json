@@ -1,0 +1,609 @@
+{
+  "_about": "Starting content of the landing page (design: preview/landing-v9, 2026-12-20). Georgian wording is the design session's; English is a translation made when the project was unified on 2026-12-21 and has not been reviewed. `media` entries point at files bundled in web/assets; seed.js turns each into a media record, and the keys are replaced by record ids. centreMapUrl is empty until there is a current map.",
+  "media": {
+    "wide": {
+      "file": "commons/exterior-2010-2400.jpg",
+      "alt": {
+        "ka": "სადგურის მოედანი",
+        "en": "Station Square"
+      },
+      "caption": {
+        "ka": "ფოტო: 2010 წელი · Manfred Rackelhuhn, Wikimedia Commons, საჯარო დომენი",
+        "en": "Photo: 2010 · Manfred Rackelhuhn, Wikimedia Commons, public domain"
+      },
+      "credit": "Manfred Rackelhuhn, Wikimedia Commons",
+      "year": 2010,
+      "isArchive": true,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tbilisi_railway_station_june_2010.jpg"
+    },
+    "foreground": {
+      "file": "foreground.jpg",
+      "decorative": true,
+      "year": 2010,
+      "isArchive": true,
+      "license": "AI retouch of the 2010 Commons photo (cars removed, foreground reconstructed); made by the design session for landing 0.9."
+    },
+    "facade": {
+      "file": "site-video/facade-2021-8.04.jpg",
+      "alt": {
+        "ka": "ცენტრის ფასადი",
+        "en": "The façade of the centre"
+      },
+      "caption": {
+        "ka": "კადრი: თბილისი ცენტრალის 2021 წლის ვიდეო",
+        "en": "Frame: Tbilisi Central's 2021 video"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2021,
+      "isArchive": true,
+      "license": "Owner material (the centre's 2021 promotional video): rights to be confirmed."
+    },
+    "inside": {
+      "file": "archive/inside-atrium-1948.jpg",
+      "alt": {
+        "ka": "შესასვლელი",
+        "en": "The entrance"
+      },
+      "caption": {
+        "ka": "ფოტო: ცენტრის არქივი, 2017 წელი ან უფრო ადრე",
+        "en": "Photo: the centre's archive, 2017 or earlier"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "atriumFlo": {
+      "file": "site-gallery/594be76c421aa90d987adff0.jpg",
+      "alt": {
+        "ka": "ატრიუმი მინის ჭერით და დიდი ფანჯრებით",
+        "en": "Atrium with a glass roof and large windows"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "hall": {
+      "file": "site-gallery/594be76b421aa90d987adfb4.jpg",
+      "alt": {
+        "ka": "ფართო დარბაზი მრგვალი ჭერით, სკამებით და ტაბლოებით",
+        "en": "Wide hall with a round ceiling, seats and departure boards"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "escalatorsLcw": {
+      "file": "site-gallery/594be76b421aa90d987adfa5.jpg",
+      "alt": {
+        "ka": "ესკალატორები და მაღაზიების ვიტრინები ორ დონეზე",
+        "en": "Escalators and shop windows on two levels"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "escalatorsRed": {
+      "file": "site-gallery/594be76b421aa90d987adfb9.jpg",
+      "alt": {
+        "ka": "წითელი ესკალატორები ვიზიტორებით",
+        "en": "Red escalators with visitors"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "foodcourt": {
+      "file": "site-gallery/594be76c421aa90d987adfdc.jpg",
+      "alt": {
+        "ka": "კვების სივრცე მინის ჭერის ქვეშ, ყვითელი და მწვანე სკამებით",
+        "en": "Food area under a glass roof, with yellow and green chairs"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "foodcourtWide": {
+      "file": "site-gallery/594be76e421aa90d987ae031.jpg",
+      "alt": {
+        "ka": "კვების სივრცის ფართო ხედი",
+        "en": "Wide view of the food area"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "foodcourt2": {
+      "file": "site-gallery/594be76d421aa90d987ae00e.jpg",
+      "alt": {
+        "ka": "მაგიდები კვების სივრცეში",
+        "en": "Tables in the food area"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "stairsDown": {
+      "file": "site-gallery/594be76e421aa90d987ae03b.jpg",
+      "alt": {
+        "ka": "ხედი კიბიდან ქვედა სართულზე",
+        "en": "View from the stairs to the lower floor"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "escalators2": {
+      "file": "site-gallery/594be771421aa90d987ae0bd.jpg",
+      "alt": {
+        "ka": "ესკალატორი და კიბე ატრიუმში",
+        "en": "Escalator and stairs in the atrium"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "elit": {
+      "file": "site-gallery/594be76c421aa90d987adfeb.jpg",
+      "alt": {
+        "ka": "მაღაზია Elit Electronics · ვიტრინა",
+        "en": "Elit Electronics shop · window"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "lcw": {
+      "file": "site-gallery/594be76f421aa90d987ae07c.jpg",
+      "alt": {
+        "ka": "მაღაზია LC Waikiki · შესასვლელი",
+        "en": "LC Waikiki shop · entrance"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "terranova": {
+      "file": "site-gallery/594be770421aa90d987ae090.jpg",
+      "alt": {
+        "ka": "მაღაზია Terranova · ვიტრინა",
+        "en": "Terranova shop · window"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "tbc": {
+      "file": "site-gallery/594be76c421aa90d987adfe1.jpg",
+      "alt": {
+        "ka": "TBC Bank-ის ფილიალი",
+        "en": "TBC Bank branch"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "zoommer": {
+      "file": "site-gallery/594be76e421aa90d987ae04f.jpg",
+      "alt": {
+        "ka": "მაღაზია Zoommer · ვიტრინა",
+        "en": "Zoommer shop · window"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "alta": {
+      "file": "site-gallery/594be76e421aa90d987ae05e.jpg",
+      "alt": {
+        "ka": "მაღაზია Alta · შესასვლელი",
+        "en": "Alta shop · entrance"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "biblus": {
+      "file": "site-gallery/594be771421aa90d987ae0d6.jpg",
+      "alt": {
+        "ka": "წიგნის მაღაზია Biblusi",
+        "en": "Biblusi bookshop"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "ceyo": {
+      "file": "site-gallery/594be76e421aa90d987ae02c.jpg",
+      "alt": {
+        "ka": "Ceyo-ს ვიტრინა",
+        "en": "Ceyo shop window"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "metromart": {
+      "file": "site-gallery/594be76c421aa90d987adfd7.jpg",
+      "alt": {
+        "ka": "Metromart-ის შესასვლელი",
+        "en": "Metromart entrance"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2017,
+      "isArchive": true,
+      "license": "tbilisicentral.ge/gallery, uploaded June 2017. Owner material: author and rights to be confirmed."
+    },
+    "brandKaBlack": {
+      "file": "brand/tc-logo-ka-black.png",
+      "alt": {
+        "ka": "თბილისი ცენტრალის ლოგო, ქართული, შავი",
+        "en": "Tbilisi Central logo, Georgian, black"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2025,
+      "license": "The centre's own logo, from TC-LOGO.zip (files dated November 2025) sent by the centre on 2026-12-21. Stored unchanged. Not placed in the design yet: the header still uses the design's own mark."
+    },
+    "brandKaWhite": {
+      "file": "brand/tc-logo-ka-white.png",
+      "alt": {
+        "ka": "თბილისი ცენტრალის ლოგო, ქართული, თეთრი",
+        "en": "Tbilisi Central logo, Georgian, white"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2025,
+      "license": "The centre's own logo, from TC-LOGO.zip (files dated November 2025) sent by the centre on 2026-12-21. Stored unchanged. Not placed in the design yet: the header still uses the design's own mark."
+    },
+    "brandEnBlack": {
+      "file": "brand/tc-logo-en-black.png",
+      "alt": {
+        "ka": "თბილისი ცენტრალის ლოგო, ინგლისური, შავი",
+        "en": "Tbilisi Central logo, English, black"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2025,
+      "license": "The centre's own logo, from TC-LOGO.zip (files dated November 2025) sent by the centre on 2026-12-21. Stored unchanged. Not placed in the design yet: the header still uses the design's own mark."
+    },
+    "brandEnWhite": {
+      "file": "brand/tc-logo-en-white.png",
+      "alt": {
+        "ka": "თბილისი ცენტრალის ლოგო, ინგლისური, თეთრი",
+        "en": "Tbilisi Central logo, English, white"
+      },
+      "credit": "Tbilisi Central",
+      "year": 2025,
+      "license": "The centre's own logo, from TC-LOGO.zip (files dated November 2025) sent by the centre on 2026-12-21. Stored unchanged. Not placed in the design yet: the header still uses the design's own mark."
+    }
+  },
+  "home": {
+    "centre": {
+      "kicker": {
+        "ka": "TBILISI CENTRAL",
+        "en": "TBILISI CENTRAL"
+      },
+      "title": {
+        "ka": "თბილისი ცენტრალი",
+        "en": "Tbilisi Central"
+      },
+      "text": {
+        "ka": "სავაჭრო ცენტრი და რკინიგზის სადგური",
+        "en": "Shopping centre and railway station"
+      },
+      "action": {
+        "ka": "სადგურის მოედანი 2",
+        "en": "2 Station Square"
+      },
+      "next": {
+        "ka": "შედი ცენტრში",
+        "en": "Enter the centre"
+      },
+      "image": "wide",
+      "imageLabel": {
+        "ka": "2010 · AI რეტუში",
+        "en": "2010 · AI retouch"
+      },
+      "foreground": "foreground"
+    },
+    "square": {
+      "kicker": {
+        "ka": "STATION SQUARE",
+        "en": "STATION SQUARE"
+      },
+      "title": {
+        "ka": "სადგურის მოედანი",
+        "en": "Station Square"
+      },
+      "text": {
+        "ka": "მეტროსადგური „სადგურის მოედანი“",
+        "en": "Station Square metro station"
+      },
+      "action": {
+        "ka": "როგორ მოვიდე",
+        "en": "Getting here"
+      },
+      "next": {
+        "ka": "ატრიუმში გადასვლა",
+        "en": "On to the atrium"
+      },
+      "image": "facade",
+      "imageLabel": {
+        "ka": "2021 · ვიდეოარქივი",
+        "en": "2021 · video archive"
+      }
+    },
+    "shops": {
+      "kicker": {
+        "ka": "SHOPPING",
+        "en": "SHOPPING"
+      },
+      "title": {
+        "ka": "მაღაზიები",
+        "en": "Shops"
+      },
+      "text": {
+        "ka": "მოძებნეთ ბრენდი ქართულად ან ლათინური ასოებით. შეგიძლიათ კატეგორიაც აირჩიოთ.",
+        "en": "Search for a brand in Georgian or Latin letters. You can also pick a category."
+      },
+      "action": {
+        "ka": "მაღაზიის ძებნა",
+        "en": "Find a shop"
+      },
+      "next": {
+        "ka": "სადგურში გადასვლა",
+        "en": "On to the station"
+      },
+      "image": "inside",
+      "imageLabel": {
+        "ka": "ატრიუმი · არქივი",
+        "en": "Atrium · archive"
+      }
+    },
+    "station": {
+      "kicker": {
+        "ka": "GEORGIAN RAILWAY",
+        "en": "GEORGIAN RAILWAY"
+      },
+      "title": {
+        "ka": "რკინიგზის სადგური",
+        "en": "Railway station"
+      },
+      "text": {
+        "ka": "მგზავრობამდე გადაამოწმეთ მატარებლის განრიგი და ბილეთების ხელმისაწვდომობა.",
+        "en": "Before you travel, check the train timetable and ticket availability."
+      },
+      "action": {
+        "ka": "მგზავრის გზამკვლევი",
+        "en": "Passenger's guide"
+      },
+      "next": {
+        "ka": "სადგურის ისტორია",
+        "en": "Station history"
+      },
+      "image": "hall",
+      "imageLabel": {
+        "ka": "დარბაზი · არქივი",
+        "en": "Hall · archive"
+      }
+    },
+    "history": {
+      "kicker": {
+        "ka": "STATION ARCHIVE",
+        "en": "STATION ARCHIVE"
+      },
+      "title": {
+        "ka": "სადგურის ისტორია",
+        "en": "Station history"
+      },
+      "text": {
+        "ka": "აირჩიეთ წელი და გაიცანით სადგურის ისტორია.",
+        "en": "Pick a year and get to know the history of the station."
+      },
+      "action": {
+        "ka": "ფოტოგალერეა",
+        "en": "Photo gallery"
+      },
+      "next": {
+        "ka": "დასაწყისში დაბრუნება",
+        "en": "Back to the start"
+      },
+      "image": "atriumFlo",
+      "imageLabel": {
+        "ka": "ატრიუმი · არქივი",
+        "en": "Atrium · archive"
+      }
+    },
+    "timeline": [
+      {
+        "year": "1872",
+        "text": {
+          "ka": "თბილისში რკინიგზის სადგური ამუშავდა. პირველმა ხაზმა თბილისი ფოთთან დააკავშირა.",
+          "en": "The railway station in Tbilisi began operating. The first line connected Tbilisi with Poti."
+        },
+        "sourceNote": "Wording from landing 0.9 (design session). No source for this year is recorded in the project: confirm before launch."
+      },
+      {
+        "year": "1988",
+        "text": {
+          "ka": "ძველი ვაგზლის ადგილას ახალი სადგურის შენობა აშენდა.",
+          "en": "A new station building was built on the site of the old one."
+        },
+        "sourceNote": "Wording from landing 0.9 (design session). No source for this year is recorded in the project: confirm before launch."
+      },
+      {
+        "year": "2010",
+        "text": {
+          "ka": "სადგურის შენობაში სავაჭრო ცენტრი „თბილისი ცენტრალი“ გაიხსნა.",
+          "en": "The Tbilisi Central shopping centre opened inside the station building."
+        },
+        "sourceNote": "Wording from landing 0.9. The year agrees with the venue record (forbes.ge 2020-02-19 and en.wikipedia, read by the research session)."
+      }
+    ],
+    "categoryShortcuts": [
+      {
+        "category": "clothing-accessories",
+        "label": {
+          "ka": "ტანსაცმელი",
+          "en": "Clothing"
+        },
+        "image": "lcw",
+        "icon": "shopwear"
+      },
+      {
+        "category": "electronics-appliances",
+        "label": {
+          "ka": "ელექტრონიკა",
+          "en": "Electronics"
+        },
+        "image": "alta",
+        "icon": "tech"
+      },
+      {
+        "category": "books-stationery",
+        "label": {
+          "ka": "წიგნები",
+          "en": "Books"
+        },
+        "image": "biblus",
+        "icon": "books"
+      }
+    ],
+    "centreMapUrl": "",
+    "menuImages": [
+      "escalatorsLcw",
+      "hall",
+      "atriumFlo",
+      "wide",
+      "facade"
+    ],
+    "menuForm": "tower",
+    "tourEnabled": true,
+    "tourVersion": "1.0",
+    "creditsIntro": {
+      "ka": "პირველ ხედში მანქანები AI რეტუშითაა მოცილებული. წინა პლანი და შესასვლელის დაფარული ნაწილები მიახლოებითაა აღდგენილი.",
+      "en": "In the first view the cars were removed by AI retouching. The foreground and the hidden parts of the entrance are an approximate reconstruction."
+    },
+    "originalPhoto": "wide",
+    "credits": [
+      {
+        "source": {
+          "ka": "Wikimedia Commons: File:Tbilisi railway station june 2010.jpg, ავტორი Manfred Rackelhuhn, 2010",
+          "en": "Wikimedia Commons: File:Tbilisi railway station june 2010.jpg, by Manfred Rackelhuhn, 2010"
+        },
+        "license": {
+          "ka": "საჯარო დომენი (Public domain)",
+          "en": "Public domain"
+        }
+      },
+      {
+        "source": {
+          "ka": "თბილისი ცენტრალის სარეკლამო ვიდეო, tbilisicentral.ge, 2021",
+          "en": "Tbilisi Central's promotional video, tbilisicentral.ge, 2021"
+        },
+        "license": {
+          "ka": "მფლობელის მასალა: უფლებები დასადასტურებელია",
+          "en": "Owner's material: rights to be confirmed"
+        }
+      },
+      {
+        "source": {
+          "ka": "tbilisicentral.ge/gallery, ატვირთული 2017 წლის ივნისში",
+          "en": "tbilisicentral.ge/gallery, uploaded in June 2017"
+        },
+        "license": {
+          "ka": "მფლობელის მასალა: ავტორი და უფლებები დასადასტურებელია",
+          "en": "Owner's material: author and rights to be confirmed"
+        }
+      }
+    ]
+  },
+  "album": {
+    "title": {
+      "ka": "ფოტოარქივი",
+      "en": "Photo archive"
+    },
+    "slug": "photo-archive",
+    "kind": "archive",
+    "cover": "wide",
+    "items": [
+      "wide",
+      "facade",
+      "inside",
+      "hall",
+      "atriumFlo",
+      "foodcourt",
+      "stairsDown",
+      "lcw",
+      "escalatorsLcw",
+      "foodcourtWide",
+      "escalators2",
+      "zoommer",
+      "escalatorsRed",
+      "elit",
+      "foodcourt2",
+      "terranova"
+    ],
+    "internalNote": "The album shown in the gallery of the landing page (landing 0.9). Same photos, same order."
+  },
+  "venue": {
+    "street": {
+      "ka": "სადგურის მოედანი 2",
+      "en": "2 Station Square"
+    },
+    "city": {
+      "ka": "თბილისი",
+      "en": "Tbilisi"
+    },
+    "postalCode": "0112",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tbilisi+Central+Station+Georgia"
+  },
+  "settings": {
+    "tagline": {
+      "ka": "სავაჭრო ცენტრი და რკინიგზის სადგური",
+      "en": "Shopping centre and railway station"
+    },
+    "seoDescription": {
+      "ka": "თბილისი ცენტრალი: სავაჭრო ცენტრი და რკინიგზის სადგური სადგურის მოედანზე. მაღაზიების ძებნა, სადგურის ბმულები, მისამართი და საკონტაქტო ინფორმაცია.",
+      "en": "Tbilisi Central: a shopping centre and railway station on Station Square. Shop search, station links, the address and contact details."
+    }
+  },
+  "categories": {
+    "jewellery": {
+      "name": {
+        "ka": "ძვირფასეულობა",
+        "en": "Jewellery"
+      }
+    },
+    "books-stationery": {
+      "keywords": {
+        "ka": "წიგნი, წიგნის მაღაზია",
+        "en": "book, bookshop"
+      }
+    },
+    "hotel": {
+      "keywords": {
+        "ka": "hotel, ოთახი",
+        "en": "hotel, room"
+      }
+    }
+  },
+  "logoNote": "From the centre's own site (tbilisicentral.ge/static/brands/images/). Original JPEG, unchanged. Some marks may be out of date; the right to use them publicly is not confirmed (docs/landing-v9/review-v9.md).",
+  "clientLogoNote": "Supplied by the centre. On a white 420 x 320 tile; nothing else changed. The right of each brand to be shown is still to be confirmed."
+}

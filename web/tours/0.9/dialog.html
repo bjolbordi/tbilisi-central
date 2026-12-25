@@ -1,0 +1,9 @@
+<!-- 3D tour 0.9: the prototype that came with the landing design. Its scripts are the files in web/
+     (tour.js, architecture.js, square.js, materials.js, textures.js), unchanged. -->
+<dialog id="tour" aria-label="{{t.tour.title}}">
+<canvas tabindex="0" aria-label="{{t.tour.canvas}}"></canvas>
+<div class="hud"><button class="round" data-exit aria-label="{{t.ui.close}}" data-icon="x"></button><div><b id="zone" aria-live="polite"></b><br><span>{{t.tour.badge}}</span></div><button class="round" data-help data-icon="info" aria-label="{{t.tour.controls}}"></button></div>
+<button id="mapToggle" aria-expanded="false" aria-controls="routes"><svg class="icon" aria-hidden="true"><use href="#i-fold"/></svg>{{t.tour.spaces}}</button><div id="routes" hidden></div><div id="guide" hidden>{{t.tour.guideAlta}}<br><br>{{t.tour.guideModel}}<br><br>{{t.tour.guideWalk}}<br>{{t.tour.guideLook}}<br>{{t.tour.guideTilt}}<br>{{t.tour.guideMouse}}<br>{{t.tour.guideEsc}}</div>
+<div id="stick"><i></i></div><button id="advance"></button>
+<button id="alta" aria-label="ალტა"><span>alta</span></button><button id="detail" hidden></button><div id="stops"></div></dialog>
+<script defer src="/static/textures.js?v={{v}}"></script><script defer src="/static/materials.js?v={{v}}"></script><script defer src="/static/square.js?v={{v}}"></script><script defer src="/static/architecture.js?v={{v}}"></script><script defer src="/static/tour.js?v={{v}}"></script>

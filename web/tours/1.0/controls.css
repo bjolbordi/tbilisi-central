@@ -1,0 +1,181 @@
+/* Station controls — keep the geometry visible between the four edges. */
+#tour{
+ --edge:clamp(18px,3vw,62px);--top:max(2.9dvh,env(safe-area-inset-top),14px);
+ --base:max(3dvh,env(safe-area-inset-bottom),14px);--raised:calc(var(--base) + 98px);
+ --surface:linear-gradient(130deg,#1c334eea,#071933ed 84%);--trim:#dfecff45;
+ --sun:linear-gradient(120deg,#ffeb97,#ffd042 82%);--shadow:0 10px 32px #00112540,inset 0 1px #ffffff18;
+ --ink:#10213a;--gold:#ffdb62;--jump:cubic-bezier(.2,.8,.25,1);
+}
+#tour .tcGlyph{display:block;width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;pointer-events:none;transition:transform .32s var(--jump)}
+#tour button:focus-visible,#tour summary:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #b17b03}
+#tour :is(.hud,#mapToggle,#mini,#stops,#stick,#detail){
+ background:var(--surface);border:1px solid var(--trim);box-shadow:var(--shadow);backdrop-filter:blur(22px) saturate(130%);color:white
+}
+#tour .hud{top:var(--top);padding:5px 6px;gap:14px;border-radius:21px;min-height:60px}
+#tour .hud>div{padding:0 5px;line-height:1.32;min-width:152px}
+#tour .hud #zone{font-size:15px;font-weight:650}
+#tour .hud span{font-size:11px;font-weight:500;letter-spacing:.015em}
+#tour .hud .round,#tour .tcHead button{border-radius:15px;border:1px solid #ffffff27;background:#ffffff0b;width:44px;height:44px;flex:none;min-height:44px}
+#tour .hud .round:hover,#tour .tcHead button:hover{background:var(--gold);color:var(--ink)}
+#tour .hud button:hover svg,#tour [data-dismiss]:hover svg{transform:scale(1.1)}
+#tour #mapToggle,#tour #alta{top:calc(var(--top) + 4px);height:52px;border-radius:17px;padding:0 19px;gap:10px;font-size:14px;font-weight:600}
+#tour #mapToggle{left:var(--edge)}
+#tour #mapToggle .tcGlyph{color:var(--gold)}
+#tour #mapToggle:hover,#tour #mini:hover{border-color:var(--gold);transform:translateY(-2px)}
+#tour #alta{right:var(--edge);border:1px solid #fff7;box-shadow:var(--shadow);background:#fffaf2;color:#a11b38}
+#tour #alta .tcGlyph{width:19px}
+#tour #alta:hover,#tour #alta[aria-pressed=true]{background:#a31d36;color:white}
+#tour #mini{top:calc(var(--top) + 70px);right:var(--edge);width:clamp(176px,17vw,255px);border-radius:18px;gap:10px;padding:13px;font-size:12px}
+#mini strong{color:var(--gold);font-weight:650}
+#tour #mini span{text-align:right}
+#tour #mini svg{max-height:min(14dvh,118px)}
+#mini svg,#routes .tcFloor>svg{filter:drop-shadow(0 3px 6px #03142c42)}
+/* One sliding highlight keeps the destination names in fixed positions. */
+#tour #stops{--gap:7px;bottom:var(--base);display:grid;grid-template-columns:repeat(5,1fr);padding:var(--gap);width:clamp(555px,43vw,690px);gap:0;border-radius:27px;isolation:isolate}
+#tour #stops:before{content:"";position:absolute;inset:var(--gap) auto var(--gap) var(--gap);width:calc((100% - 2 * var(--gap))/5);transform:translateX(calc(var(--current,0) * 100%));background:var(--sun);box-shadow:inset 0 1px #fff7,0 3px 15px #010a213b;border-radius:20px;z-index:-1;transition:transform .42s var(--jump)}
+#tour #stops button{background:transparent;flex-direction:column;min-width:0;padding:6px 0;height:67px;border-radius:20px;color:#f8fbff;font-size:12px;font-weight:550;line-height:1.2;gap:5px;transition:color .2s,background-color .2s}
+#tour #stops button[aria-current=true]{color:#0c1c31;font-weight:700}
+#tour #stops .tcGlyph{width:29px;height:29px;stroke-width:1.65}
+#tour #stops button[aria-current=true] .tcGlyph{stroke-width:1.93}
+@media(hover:hover){
+ #tour #stops button:not([aria-current=true]):hover{background:#ffffff12;color:var(--gold)}
+ #tour #stops button:hover svg{transform:translateY(-2px)}
+ #tour #advance:hover,#tour #otherRide:hover{transform:translateY(-3px);box-shadow:0 10px 32px #06152d55}
+ #tour button[data-ui^="up"]:hover .tcGlyph{transform:translate(2px,-2px)}
+ #tour button[data-ui^="down"]:hover .tcGlyph{transform:translate(2px,2px)}
+}
+#tour #stick{bottom:var(--raised);left:var(--edge);width:112px;height:112px;background:radial-gradient(circle,#08162cdb 42%,#1b3047df 44%,#091930e8 70%);box-shadow:var(--shadow),inset 0 0 0 5px #ffffff08}
+#tour #stick:before{content:"";position:absolute;inset:18%;border-radius:50%;border:1px dashed #daeaff57}
+#tour #stick svg{position:absolute;inset:0;stroke:#ffde72;stroke-width:1.65;fill:none;stroke-linejoin:round;stroke-linecap:round;pointer-events:none}
+#tour #stick i{position:relative;z-index:1;width:45%;height:45%;background:radial-gradient(circle at 38% 21%,#fff1a8,#ffd558 60%,#d6931c);border:1px solid #ffef9b;box-shadow:0 5px 15px #0007,inset 0 -3px #bd770728}
+#tour #stick i:before{content:"";position:absolute;inset:20%;border-radius:50%;border:1px solid #b5822052;box-shadow:0 1px #ffefa5}
+#tour #stick:active{cursor:grabbing;border-color:var(--gold)}
+#tour #advance,#tour #otherRide,#tour #detail{--h:61px;right:var(--edge);bottom:var(--raised);padding:7px 20px 7px 8px;min-height:var(--h);min-width:158px;max-width:min(43vw,290px);border:1px solid #ffe689;gap:12px;font-size:15px;font-weight:650;border-radius:20px;background:var(--sun);color:var(--ink);box-shadow:var(--shadow);line-height:1.35}
+#tour #otherRide,#tour #detail{bottom:calc(var(--raised) + 71px);background:var(--surface);backdrop-filter:blur(20px);border-color:var(--trim);color:white}
+#tour #advance:has(b),#tour #otherRide:has(b){padding-right:11px;width:196px;justify-content:flex-start}
+#tour [data-ui] i,#tour #routes .tcPlace i,#tour #choices .tcPlace i{display:grid;place-items:center;border-radius:14px;width:44px;height:44px;flex:none;background:#11233d;color:var(--gold);box-shadow:0 2px 6px #0001}
+#tour #otherRide i{background:#ffffff14}
+#tour [data-ui] .tcGlyph{width:27px;height:27px}
+#tour [data-ui] b{margin-left:auto;min-width:39px;padding:6px 5px;border-radius:11px;background:#47370019;font:bold 18px/1.2 Arial,sans-serif;font-variant-numeric:tabular-nums}
+#tour #otherRide b{color:var(--gold);background:#ffffff12}
+#tour [data-ui] span{animation:tcLabel .25s var(--jump)}
+#tour #detail{padding-inline:16px}
+@keyframes tcLabel{from{opacity:.35;transform:translateY(3px)}}
+#tour #veil{position:absolute;inset:0;z-index:9;background:#02102661;backdrop-filter:blur(4px);animation:tcVeil .2s ease-out}
+@keyframes tcVeil{from{opacity:0}}
+#tour :is(#routes,#guide,#choices){z-index:10;position:absolute;background:linear-gradient(145deg,#182f4bfa,#081932fc 82%);box-shadow:0 26px 66px #00142961,inset 0 1px #ffffff13;border:1px solid var(--trim);padding:0;max-height:calc(100% - 2 * var(--top));backdrop-filter:blur(22px);border-radius:26px;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;color:white;scroll-padding-block:183px 14px;animation:tcPanel .32s var(--jump)}
+#tour #routes{left:var(--edge);top:var(--top);width:min(398px,100% - 2 * var(--edge))}
+#tour #guide,#tour #choices{top:50%;left:50%;transform:translate(-50%,-50%);width:min(428px,100% - 28px);scroll-padding-top:80px}
+#tour #choices{width:min(346px,100% - 28px)}
+@keyframes tcPanel{from{opacity:.2;translate:0 10px}}
+#tour .tcHead{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:12px;padding:13px 16px 13px 21px;background:#132943;font-size:18px;line-height:1.3;border-bottom:1px solid #ffffff15}
+#tour .tcHead>svg{color:var(--gold);width:27px;height:27px}
+#tour :is(#routes,#guide,#choices) .tcHead button{padding:0;justify-content:center;margin-left:auto}
+#tour .floorTabs{top:71px;background:#11253f;padding:9px 14px;gap:3px;z-index:2;box-shadow:0 5px 14px #00152e24}
+#tour #routes .floorTabs button{min-height:41px;border-radius:12px;font:600 14px Arial;color:#e4ecfa}
+#tour #routes .floorTabs button[aria-pressed=true]{background:var(--sun);color:var(--ink)}
+#tour .tcBody{padding:14px 19px 20px}
+#tour .tcBody h3{margin:16px 0 6px;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--gold)}
+#tour .tcBody h3:first-child{margin-top:0}
+#tour .tcBody p,#tour .tcBody em{color:#c6d3e6;font:inherit;font-size:13px;line-height:1.65}
+#tour #routes .tcFloor{background:#ffffff09;border:1px solid #ffffff24;display:grid;justify-content:stretch;border-radius:16px;padding:13px}
+#tour #routes .tcFloor:hover{border-color:#ffda6377}
+#tour #routes .tcFloor span{display:flex;align-items:center;gap:9px;color:white;margin:0;line-height:1.4;font-family:inherit;font-size:15px;font-weight:600}
+#tour #routes .tcFloor>svg{max-height:100px;width:100%}
+#tour #routes .tcFloor em{font-size:12px}
+#tour :is(#choices,#routes) button.tcPlace{width:100%;display:flex;align-items:center;justify-content:flex-start;gap:12px;padding:9px 4px;border:0;border-bottom:1px solid #ffffff17;text-align:left;border-radius:0;color:white}
+#tour :is(#choices,#routes) button.tcPlace:hover{background:#ffffff0b;border-radius:10px}
+#tour :is(#choices,#routes) .tcPlace span{margin:0;color:inherit;font:inherit;font-size:14px;font-weight:550}
+#tour .tcPlace em{display:block;font-size:11px;font-weight:400}
+#tour #routes .tcPlace i,#tour #choices .tcPlace i{color:var(--tone,var(--gold));width:37px;height:37px;border-radius:12px;background:#ffffff0d}
+#tour #routes .tcPlace i{color:color-mix(in srgb,var(--tone,var(--gold)),white 31%)}
+#tour :is(#routes,#choices) .tcPlace>svg{margin-left:auto;width:18px;color:#cbd8e6}
+#tour #routes details button{justify-content:flex-start}
+#tour #routes summary{font-size:14px}
+#tour .tcKeys{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;align-items:center;font-size:13px}
+.tcKeys kbd{padding:5px 8px;border-radius:8px;border:1px solid #ffffff28;background:#ffffff0d;text-align:center;font:600 13px monospace}
+@media(max-width:900px){
+ #tour{--edge:18px}
+ #tour #stops{width:min(590px,96vw)}
+ #tour .hud>div{min-width:0}
+ #tour .hud #zone{max-width:32vw}
+ #tour #mini{width:157px}
+}
+@media(max-width:790px){
+ #tour{--edge:clamp(10px,3.7vw,20px);--top:max(12px,env(safe-area-inset-top));--base:max(12px,env(safe-area-inset-bottom));--raised:calc(var(--base) + 91px)}
+ #tour .hud{padding:4px 5px;min-height:54px;gap:7px}
+ #tour .hud #zone{font-size:13px;max-width:49vw;white-space:nowrap}
+ #tour .hud span{font-size:10px}
+ #tour #mapToggle,#tour #alta{top:calc(var(--top) + 64px);height:44px;border-radius:15px;gap:7px;padding-inline:12px;font-size:13px}
+ #tour #mini{top:calc(var(--top) + 118px);padding:8px 10px;width:132px;border-radius:14px;font-size:11px}
+ #tour #mini svg{max-height:58px;margin-top:5px}
+ #tour #stick{width:95px;height:95px}
+ #tour #stops{width:min(530px,100% - 2 * var(--edge));max-width:none;--gap:5px;border-radius:21px}
+ #tour #stops button{height:59px;border-radius:16px;font-size:clamp(9px,2.6vw,12px);gap:4px}
+ #tour #stops:before{border-radius:16px}
+ #tour #stops button svg{width:25px;height:25px}
+ #tour #advance,#tour #otherRide,#tour #detail{min-height:50px;font-size:13px;border-radius:17px;gap:8px;padding:6px 13px 6px 6px;min-width:128px;max-width:53vw}
+ #tour #advance:has(b),#tour #otherRide:has(b){width:163px;padding-right:8px}
+ #tour #otherRide,#tour #detail{bottom:calc(var(--raised) + 60px)}
+ #tour [data-ui] i{width:36px;height:36px;border-radius:12px}
+ #tour [data-ui] .tcGlyph{width:23px;height:23px}
+ #tour [data-ui] b{min-width:34px;font-size:16px}
+}
+@media(max-width:370px){
+ #tour{--edge:8px;--raised:calc(var(--base) + 79px)}
+ #tour #stops button{font-size:8.7px;height:54px;letter-spacing:-.02em}
+ #tour #stick{width:84px;height:84px}
+ #tour .tcBody{padding-inline:13px}
+ #tour .hud span{font-size:9px}
+}
+@media(max-height:540px) and (orientation:landscape){
+ #tour{--edge:12px;--base:max(8px,env(safe-area-inset-bottom));--top:8px;--raised:calc(var(--base) + 7px)}
+ #tour #mini{display:none}
+ #tour #mapToggle,#tour #alta{top:var(--top);padding-inline:10px;height:46px;font-size:12px;gap:5px}
+ #tour #mapToggle .tcGlyph{width:19px}
+ #tour .hud{min-height:48px;padding:3px;gap:3px}
+ #tour .hud #zone{max-width:31vw;font-size:12px}
+ #tour .hud span{font-size:9px}
+ #tour #stick{width:76px;height:76px}
+ #tour #stops{left:calc(50% - 38px);width:min(490px,100% - 310px);--gap:4px;border-radius:18px}
+ #tour #stops button{height:51px;font-size:10px}
+ #tour #stops button svg{width:22px;height:22px}
+ #tour #stops:before,#tour #stops button{border-radius:14px}
+ #tour #advance,#tour #otherRide,#tour #detail{min-height:48px;font-size:12px;gap:7px;padding:5px 11px 5px 6px;min-width:125px;max-width:174px;border-radius:16px}
+ #tour #advance:has(b),#tour #otherRide:has(b){width:158px}
+ #tour [data-ui] i{width:36px;height:36px;border-radius:12px}
+ #tour #otherRide,#tour #detail{bottom:calc(var(--raised) + 55px)}
+ #tour .floorTabs{position:static}
+ #tour #routes{scroll-padding-top:80px}
+}
+@media(max-width:700px) and (max-height:540px) and (orientation:landscape){
+ #tour #stops span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ #tour #stops{width:min(330px,100% - 298px)}
+ #tour #stops button{height:44px}
+ #tour #stops button svg{width:25px;height:25px}
+}
+@media(max-width:550px) and (orientation:landscape){
+ #tour #stops{left:50%;width:90vw}
+ #tour{--raised:calc(var(--base) + 60px)}
+ #tour #mapToggle{font-size:0;gap:0}
+ #tour #alta .tcGlyph{display:none}
+ #tour .hud #zone{max-width:33vw}
+}
+@media(prefers-reduced-motion:reduce){#tour *,#tour *:before,#tour *:after{transition:none!important;animation:none!important}}
+/* Direction stays in the same physical place when the user turns. */
+#tour:has(#otherRide[data-ui^="down"]:not([hidden])) #advance{bottom:calc(var(--raised) + var(--pair-gap,71px))}
+#tour #otherRide[data-ui^="down"]{bottom:var(--raised)}
+@media(max-width:790px){#tour{--pair-gap:60px}}
+@media(max-height:540px) and (orientation:landscape){#tour{--pair-gap:55px}}
+#tour #routes .floorTabs{display:flex;flex-wrap:wrap;gap:3px}
+#tour #routes .floorTabs button{flex:1 0 calc((100% - 18px) / 7)}
+#tour #routes .floorTabs button[data-level^=P]{flex-basis:calc((100% - 12px) / 5);background:#ffffff08;color:#c4d5ec}
+#tour #routes .floorTabs button[data-level][aria-pressed=true]{background:var(--sun);color:var(--ink)}
+#tour #routes .floorTabs button:hover{background:#ffffff20}
+#tour .tcBody .routeHint{font-size:12px;margin:0 0 4px;color:#c7d6e5}
+#tour .tcPlace .tcGlyph{width:22px;height:22px}
+#tour .tcBody button:focus-visible{outline-offset:-2px;box-shadow:none}
+#tour #stops button:active svg,#tour [data-ui]:active i{scale:.94}
+#tour .tcHead button:focus-visible{outline-offset:-1px}
+#tour #routes .tcPlace span em{font-size:12px;line-height:1.45;margin-top:3px}
+#tour #routes .tcPlace span{line-height:1.5}

@@ -1,0 +1,31 @@
+/* What tour 1.0 adds to the controls of 0.13. */
+#tour{background:#0b1626}
+#tour canvas{transition:none}
+/* While the station is on its way: a soft still of it, a thin line that fills, and the way out. */
+#tour #load{position:absolute;inset:0;z-index:3;display:grid;place-items:center;color:#fff;background:#0b1626 center/cover;text-align:center;transition:opacity .5s,visibility .5s}
+#tour #load:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,#0b1626d9,#0b1626a6 45%,#0b162680)}
+#tour #load[data-done]{opacity:0;visibility:hidden;pointer-events:none}
+#tour #load>div{position:relative;display:grid;gap:14px;justify-items:center;width:min(330px,84vw)}
+#tour #load b{font-size:20px;font-weight:650}
+#tour #load p{margin:0;font-size:14px;line-height:1.6;color:#d8e2ef}
+#tour #load p:empty{display:none}
+#tour #load [role=progressbar]{display:block;width:100%;height:4px;border-radius:4px;background:#ffffff2e;overflow:hidden}
+#tour #load [role=progressbar] i{display:block;height:100%;border-radius:4px;background:#ffd042;transform:scaleX(var(--part,0));transform-origin:left;transition:transform .3s}
+#tour #load button{min-height:48px;padding:0 24px;border-radius:16px;background:linear-gradient(120deg,#ffeb97,#ffd042 82%);color:#10213a;font-weight:650}
+#tour:not([data-state=ready]) :is(#mapToggle,#mini,#stick,#advance,#otherRide,#alta,#stops,[data-help],#hint){visibility:hidden}
+#tour .hud{z-index:5}
+/* Where a click on the floor leads. */
+#tour #target{position:absolute;left:0;top:0;width:46px;height:20px;margin:-10px 0 0 -23px;border-radius:50%;border:2px solid #ffdb62;box-shadow:0 0 14px #ffdb6280;pointer-events:none;animation:tcTarget .7s ease-out forwards}
+@keyframes tcTarget{from{opacity:1;scale:.35}to{opacity:0;scale:1.15}}
+@media(max-width:350px){#tour .hud #zone{font-size:12px;max-width:53vw}}
+/* A short word when an escalator goes the other way. */
+#tour #hint{position:absolute;left:50%;bottom:calc(var(--raised) + 6px);translate:-50% 0;margin:0;padding:11px 18px;border-radius:15px;max-width:min(330px,80vw);background:#0a1b33f2;border:1px solid #ffdb6266;color:#fff;font-size:14px;line-height:1.4;text-align:center;opacity:0;transition:opacity .25s;pointer-events:none;z-index:4}
+#tour #hint[data-on]{opacity:1}
+@media(max-width:790px){#tour #hint{bottom:calc(var(--raised) + 128px)}}
+@media(max-height:540px) and (orientation:landscape){#tour #hint{bottom:calc(var(--raised) + 74px)}}
+/* The maps: drawn in metres, with names where they fit. */
+#mini text,#routes text{font-family:Arial,"Noto Sans Georgian",sans-serif;font-weight:700;fill:#fff;pointer-events:none}
+#tour #mini svg{background:#8fa0b0;border-radius:9px;width:100%;max-height:none;aspect-ratio:50/26;filter:none}
+#tour #routes .tcFloor>svg{width:100%;height:auto;max-height:min(30dvh,190px);filter:none}
+#tour #routes .tcFloor [data-item]:hover{filter:brightness(1.18)}
+@media(prefers-reduced-motion:reduce){#tour #target{display:none}}

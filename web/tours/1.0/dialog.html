@@ -1,0 +1,11 @@
+<!-- 3D tour 1.0. The controls are those of 0.13 (layout.css and controls.css are its styles, tour.css adds to
+     them); the station itself is new: see README.md next to this file. The words come from the site. -->
+<link rel="stylesheet" href="/static/tours/1.0/layout.css?v={{v}}"><link rel="stylesheet" href="/static/tours/1.0/controls.css?v={{v}}"><link rel="stylesheet" href="/static/tours/1.0/tour.css?v={{v}}">
+<dialog id="tour" aria-label="{{t.tour.title}}">
+<div id="veil" hidden></div><canvas tabindex="0" aria-label="{{t.tour.canvas}}"></canvas><i id="target" hidden></i>
+<div id="load" hidden><div><b></b><p></p><i role="progressbar" aria-valuemin="0" aria-valuemax="100"><i></i></i><button hidden></button></div></div>
+<div class="hud"><button class="round" data-exit aria-label="{{t.ui.close}}"></button><div><b id="zone" aria-live="polite"></b><br><span id="badge">{{t.tour.badge}}</span></div><button class="round" data-help aria-label="{{t.tour.controls}}"></button></div>
+<button id="mapToggle" aria-expanded="false" aria-controls="routes"></button><div id="routes" role="dialog" aria-label="{{t.tour.spaces}}" hidden></div><div id="guide" role="dialog" aria-label="{{t.tour.controls}}" hidden></div>
+<button id="mini" hidden></button><div id="choices" role="dialog" hidden></div><div id="stick"><i></i></div><p id="hint" role="status"></p><button id="otherRide" hidden></button><button id="advance"></button>
+<button id="alta"><span>alta</span></button><div id="stops" role="group"></div></dialog>
+<script type="module" src="/static/tours/1.0/tour.js?v={{v}}"></script>

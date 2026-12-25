@@ -1,0 +1,345 @@
+{
+  "_about": "Seed block 3 from the content session (2026-12-19). Sources marked (research) were read by the research session, (site) by the content session on tbilisicentral.ge. Nothing here was confirmed by the owner.",
+  "venue": {
+    "name": {
+      "ka": "თბილისი ცენტრალი",
+      "en": "Tbilisi Central"
+    },
+    "address": {
+      "ka": "სადგურის მოედანი 2, 0112 თბილისი",
+      "en": "2 Station Square, 0112 Tbilisi"
+    },
+    "about": {
+      "ka": "თბილისი ცენტრალი 2010 წლიდან მუშაობს თბილისის რკინიგზის სადგურის შენობაში, სადგურის მოედანზე.",
+      "en": "Tbilisi Central has been open since 2010 inside Tbilisi's railway station building on Station Square."
+    },
+    "metro": {
+      "ka": "მეტრო: „სადგურის მოედანი“, ორივე ხაზის გადასაჯდომი სადგური.",
+      "en": "Metro: Station Square, the interchange of both lines."
+    },
+    "phones": [
+      {
+        "number": "+995322350310",
+        "kind": "full"
+      }
+    ],
+    "emails": [
+      {
+        "address": "info@tbilisicentral.ge"
+      }
+    ],
+    "facebookUrl": "https://www.facebook.com/TbilisiCentral/",
+    "legalRecord": "",
+    "railway": {
+      "operator": {
+        "ka": "საქართველოს რკინიგზა",
+        "en": "Georgian Railway"
+      },
+      "ticketsUrl": "https://gr.com.ge",
+      "timetableUrl": "https://gr.com.ge/ka/schedule",
+      "rulesUrl": "https://www.railway.ge/en/information-for-passengers/",
+      "hotline": "1331",
+      "phone": "+995322199010",
+      "email": "callcenter@railway.ge",
+      "ticketOfficeFloor": "L3",
+      "passengerInfo": {
+        "ka": "ბილეთის შესაძენად საჭიროა მგზავრის პირადი ნომერი, მატარებელში ასასვლელად კი ბილეთი და პირადობის დამადასტურებელი დოკუმენტი.",
+        "en": "To buy a ticket you need the passenger's personal number; to board, the ticket and an identity document."
+      },
+      "sourceNote": "Schedule link: gr.com.ge/ka/schedule, the railway's live table (read with JavaScript on 2026-12-19); the older railway.ge/en/traffic-general-schedule/ page is stale and is not stored. Tickets: gr.com.ge (tickets.railway.ge redirects there). Hotline 1331, given as 24/7, and callcenter@railway.ge: gr.com.ge contact tab, 2026-12-19; the corporate site gives railway@railway.ge, kept here only as a note. No train times or fares are stored: the table carries no date label and prices change, so the page links out. passengerInfo: railway.ge 'Information for passengers', English page, undated; the Georgian sentence is the research session's translation, not the railway's wording. ticketOfficeFloor: level 3 of the centre's printed map, which draws two ticket offices there; the old map and a guide of November 2026 also say floor 3, a review of 2024 says floor 2. It reaches the site only once floor labels are switched on.",
+      "reviewOn": "2027-03-01",
+      "hotlineHours": {
+        "ka": "სადღეღამისოდ",
+        "en": "24/7"
+      }
+    },
+    "verification": {
+      "verified": false,
+      "basis": "legacy-site",
+      "sourceNote": "name: (site) both language versions; Facebook page title (research). address: (site) 'სადგურის მოედანი N2, 0112 თბილისი'; also 08.ge, Yandex and a DAISO press release of 2026-10-07 (research); the English form is the content session's rendering. phone: (site); also 08.ge and the Yandex mall listing (research); not test-called; another number on a map listing is not used. email: (site); also 08.ge (research). facebookUrl: linked from (site). about, opened 2010: forbes.ge 2020-02-19 and en.wikipedia (research); one article says 2003 and is treated as an error. metro: en.wikipedia, edited 2026-08-23 (research); no exit or walking detail is sourced. Left out because not sourced: maps link, bus lines, taxi drop-off, parking details, station or ticket-office hours, left luggage, any area, visitor or parking figure."
+    }
+  },
+  "defaultSchedule": {
+    "name": {
+      "ka": "კომპლექსის საათები",
+      "en": "Centre hours"
+    },
+    "isDefault": true,
+    "weekly": [
+      {
+        "day": "mon",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ]
+      },
+      {
+        "day": "tue",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ]
+      },
+      {
+        "day": "wed",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ]
+      },
+      {
+        "day": "thu",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ]
+      },
+      {
+        "day": "fri",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ]
+      },
+      {
+        "day": "sat",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ]
+      },
+      {
+        "day": "sun",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ]
+      }
+    ],
+    "exceptions": [],
+    "verification": {
+      "verified": false,
+      "basis": "external-source",
+      "sourceNote": "The old site's Georgian page says 10:00-22:00 while its English page says 11:00; kimiabroad.com of 2026-11-18, the DAISO press release of 2026-10-07 (its planned store hours) and a Yandex listing ('open until 22:00') support 10:00-22:00; no 2026 statement by the centre itself (research)."
+    }
+  },
+  "notice": {
+    "kind": "service",
+    "placements": [
+      "station",
+      "getting-here"
+    ],
+    "active": true,
+    "startAt": "2026-10-27",
+    "endAt": null,
+    "reviewOn": "2027-09-01",
+    "priority": 1,
+    "text": {
+      "ka": "ბაქნების რეაბილიტაცია მიმდინარეობს. საქართველოს რკინიგზის ცნობით, დასრულება 2027 წლის შემოდგომაზე იგეგმება. ბაქანზე გასასვლელი გზა შეიძლება შეცვლილი იყოს: მოდით ცოტა ადრე და მიჰყევით მითითებებს ადგილზე.",
+      "en": "The platforms are under rehabilitation. According to Georgian Railway, completion is planned for autumn 2027. The way to the platforms may be changed: come a little early and follow the signs on site."
+    },
+    "shortText": {
+      "ka": "ბაქნების რეაბილიტაცია: მოდით ცოტა ადრე.",
+      "en": "Platform works: please come a little early."
+    },
+    "sourceLine": {
+      "ka": "წყარო: საქართველოს რკინიგზის განცხადება, 2026 წლის ოქტომბერი",
+      "en": "Source: Georgian Railway statement, October 2026"
+    },
+    "sourceNote": "Georgian Railway statement as relayed word for word by geotimes.ge, commersant.ge and sputnik-georgia.com on 2026-10-27 (research); not read on a Georgian Railway channel. The statement's own word is რეაბილიტაცია; completion is planned for autumn 2027, no day given, so endAt is empty. The advice to come early is ours, not the railway's."
+  },
+  "categories": [
+    {
+      "slug": "clothing-accessories",
+      "name": {
+        "ka": "ტანსაცმელი და აქსესუარები",
+        "en": "Clothing and accessories"
+      },
+      "scope": "shop",
+      "allowInheritHours": true,
+      "order": 1
+    },
+    {
+      "slug": "electronics-appliances",
+      "name": {
+        "ka": "ელექტრონიკა და ტექნიკა",
+        "en": "Electronics and appliances"
+      },
+      "scope": "shop",
+      "allowInheritHours": true,
+      "order": 2
+    },
+    {
+      "slug": "home-everyday",
+      "name": {
+        "ka": "სახლი და ყოველდღიური ნივთები",
+        "en": "Home and everyday goods"
+      },
+      "scope": "shop",
+      "allowInheritHours": true,
+      "order": 3
+    },
+    {
+      "slug": "books-stationery",
+      "name": {
+        "ka": "წიგნები და საკანცელარიო",
+        "en": "Books and stationery"
+      },
+      "scope": "shop",
+      "allowInheritHours": true,
+      "order": 4
+    },
+    {
+      "slug": "jewellery",
+      "name": {
+        "ka": "საიუველირო",
+        "en": "Jewellery"
+      },
+      "scope": "shop",
+      "allowInheritHours": true,
+      "order": 5
+    },
+    {
+      "slug": "food",
+      "name": {
+        "ka": "კვება",
+        "en": "Food and drink"
+      },
+      "scope": "food",
+      "allowInheritHours": true,
+      "order": 6
+    },
+    {
+      "slug": "services",
+      "name": {
+        "ka": "სერვისები",
+        "en": "Services"
+      },
+      "scope": "service",
+      "allowInheritHours": true,
+      "order": 7
+    },
+    {
+      "slug": "hotel",
+      "name": {
+        "ka": "სასტუმრო",
+        "en": "Hotel"
+      },
+      "scope": "hotel",
+      "allowInheritHours": false,
+      "order": 8
+    }
+  ],
+  "floors": [
+    { "key": "L0", "label": "-1" },
+    { "key": "L1", "label": "0" },
+    { "key": "L2", "label": "1" },
+    { "key": "L3", "label": "3" },
+    { "key": "L4", "label": "4" },
+    { "key": "L5", "label": "5" },
+    { "key": "L6", "label": "6" }
+  ],
+  "settings": {
+    "siteName": {
+      "ka": "თბილისი ცენტრალი",
+      "en": "Tbilisi Central"
+    },
+    "contactTopics": [
+      {
+        "key": "general",
+        "label": {
+          "ka": "ზოგადი შეკითხვა",
+          "en": "General question"
+        }
+      },
+      {
+        "key": "leasing",
+        "label": {
+          "ka": "ფართის იჯარა",
+          "en": "Leasing"
+        }
+      },
+      {
+        "key": "lost-found",
+        "label": {
+          "ka": "დაკარგული ნივთი",
+          "en": "Lost property"
+        }
+      },
+      {
+        "key": "feedback",
+        "label": {
+          "ka": "შენიშვნა ან წინადადება",
+          "en": "Feedback"
+        }
+      }
+    ],
+    "searchShortcuts": [
+      {
+        "words": {
+          "ka": "ბილეთი, სალარო, მატარებელი, რკინიგზა, ბაქანი, განრიგი",
+          "en": "ticket, tickets, train, railway, platform, timetable"
+        },
+        "target": "station",
+        "text": {
+          "ka": "მატარებლის ბილეთები და განრიგი: იხილეთ სადგურის განყოფილება.",
+          "en": "Train tickets and timetable: see the station section."
+        }
+      }
+    ]
+  },
+  "navigation": {
+    "header": [
+      {
+        "label": {
+          "ka": "მაღაზიები",
+          "en": "Shops"
+        },
+        "href": "/shops"
+      },
+      {
+        "label": {
+          "ka": "საათები",
+          "en": "Hours"
+        },
+        "href": "/hours"
+      },
+      {
+        "label": {
+          "ka": "როგორ მოვიდეთ",
+          "en": "Getting here"
+        },
+        "href": "/getting-here"
+      },
+      {
+        "label": {
+          "ka": "კონტაქტი",
+          "en": "Contact"
+        },
+        "href": "/contact"
+      }
+    ],
+    "footer": []
+  }
+}

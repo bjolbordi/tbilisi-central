@@ -1,0 +1,1151 @@
+[
+  {
+    "slug": "zoommer",
+    "name": "Zoommer",
+    "aliases": [
+      "ზუმერი",
+      "zoomer",
+      "Zoomer"
+    ],
+    "categorySlug": "electronics-appliances",
+    "tagline": {
+      "ka": "სმარტფონები და ელექტრონიკა",
+      "en": "Smartphones and electronics"
+    },
+    "logoFile": "logos-2025/zoommer.png",
+    "floors": [
+      "L3"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 3 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). zoommer.ge/branches says III floor; the old site's 2021 shop map agrees. Building numbering convention not yet confirmed by the owner. The brand writes \"III სართული\"; the old map has 3. Printed map: level 3 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "tenant-site",
+    "sourceNote": "zoommer.ge/branches (copyright 2026) lists the Tbilisi Central branch; seen 2026-12-19. Also listed on madloba.info in 2026. Landing 0.9 source: zoommer.ge/branches. Shown on the centre's printed map.",
+    "researchNotes": "Logo replaced on 2026-12-22; the earlier logo came from the old site.",
+    "floorPublicNote": {
+      "ka": "სართულს ბრენდიც ადასტურებს.",
+      "en": "The brand states the same floor."
+    },
+    "hoursMode": "custom",
+    "customWeekly": [
+      {
+        "day": "mon",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "tue",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "wed",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "thu",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "fri",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "sat",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "sun",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      }
+    ],
+    "hoursBasis": "tenant-site",
+    "hoursNote": "Landing 0.9: 10:00-20:00 daily from zoommer.ge/branches. zoommer.ge/branches: daily 10:00-20:00.",
+    "phone": "+995 599 862 449",
+    "contactBasis": "tenant-site",
+    "contactNote": "From zoommer.ge/branches as recorded in landing 0.9 (review-v9.md). Not test-called. From the brand's own store page, read by the content session on 2026-12-19. Not test-called.",
+    "website": "https://zoommer.ge/branches"
+  },
+  {
+    "slug": "elit-electronics",
+    "name": "Elit Electronics",
+    "aliases": [
+      "ელიტ ელექტრონიქსი",
+      "ელიტი",
+      "elite electronics",
+      "Elite",
+      "Elite Electronics"
+    ],
+    "categorySlug": "electronics-appliances",
+    "tagline": {
+      "ka": "ელექტრონიკა და საყოფაცხოვრებო ტექნიკა",
+      "en": "Electronics and home appliances"
+    },
+    "logoFile": "elit_electronics.jpg",
+    "floors": [
+      "L0"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 0 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). The brand's head office in the same building is on the 3rd floor by its own page; that is not the shop's floor. Printed map: level -1 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "tenant-site",
+    "sourceNote": "ee.ge/branches and ee.ge/en/branches list a store row for Tbilisi Central, separate from the head-office line; read with JavaScript on by the content session on 2026-12-19. Also listed on madloba.info (card updated 2026-09-23). Landing 0.9 source: ee.ge/branches (წაკითხულია 2026-12-19). Shown on the centre's printed map.",
+    "researchNotes": "Name form to settle with the owner: the brand's own site writes Elite; listings and the shop sign in the archive photo write Elit Electronics / ელიტ ელექტრონიქსი.",
+    "hoursMode": "custom",
+    "customWeekly": [
+      {
+        "day": "mon",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "tue",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "wed",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "thu",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "fri",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "sat",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "sun",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      }
+    ],
+    "hoursBasis": "tenant-site",
+    "hoursNote": "Landing 0.9: 10:00-21:00 daily from ee.ge/branches. ee.ge/branches: Mon-Sat 10:00-21:00, Sunday 10:00-21:00 (2026-12-19). madloba.info gave Mon-Sat 10:00-20:00, Sun 11:00-19:00; superseded by the brand's own page.",
+    "phone": "*4848",
+    "contactBasis": "tenant-site",
+    "email": "info@ee.ge",
+    "contactNote": "From ee.ge/branches as recorded in landing 0.9 (review-v9.md). Not test-called.",
+    "website": "https://ee.ge/branches"
+  },
+  {
+    "slug": "kontakt-home",
+    "name": "Kontakt",
+    "aliases": [
+      "kontakt",
+      "Kontakt Home",
+      "kontakt home",
+      "კონტაქტ ჰოუმი",
+      "კონტაქტი"
+    ],
+    "categorySlug": "electronics-appliances",
+    "tagline": {
+      "ka": "ტექნიკა და ელექტრონიკა",
+      "en": "Appliances and electronics"
+    },
+    "logoFile": "logos-2025/kontakt.png",
+    "floors": [
+      "L1"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 1 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). Two readings: floor 1 on the old site's 2021 shop map; 2nd floor on madloba.info (2026). The brand writes \"2 სართ.\"; the old map has 1. The difference between brand pages and the old map is not one fixed offset. Printed map: level 0 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "tenant-site",
+    "sourceNote": "kontakt.ge/shops lists the branch; seen 2026-12-19. Also on madloba.info in 2026. Landing 0.9 source: kontakt.ge/shops. Shown on the centre's printed map.",
+    "researchNotes": "Shown as \"Kontakt\" since 2026-12-22 (was \"Kontakt Home\"). The address of the page keeps the old slug. Name to be confirmed.",
+    "floorPublicNote": {
+      "ka": "ბრენდის გვერდზე მითითებულია სართული 2.",
+      "en": "The brand's page states floor 2."
+    },
+    "hoursMode": "custom",
+    "customWeekly": [
+      {
+        "day": "mon",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "tue",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "wed",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "thu",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "fri",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "sat",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "sun",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      }
+    ],
+    "hoursBasis": "tenant-site",
+    "hoursNote": "Landing 0.9: 10:00-21:00 daily from kontakt.ge/shops. kontakt.ge/shops: 10:00-21:00; days not given in the research report.",
+    "phone": "*6060",
+    "contactBasis": "tenant-site",
+    "contactNote": "From kontakt.ge/shops as recorded in landing 0.9 (review-v9.md). Not test-called. From the brand's own store page, read by the content session on 2026-12-19. Not test-called. *6060 is the brand hotline, not a branch line.",
+    "website": "https://kontakt.ge/shops"
+  },
+  {
+    "slug": "alta",
+    "name": "Alta",
+    "aliases": [
+      "ალტა",
+      "altaokay",
+      "Alta Okay",
+      "ალტაოკეი"
+    ],
+    "categorySlug": "electronics-appliances",
+    "tagline": {
+      "ka": "კომპიუტერები და ელექტრონიკა",
+      "en": "Computers and electronics"
+    },
+    "logoFile": "alta_ok.jpg",
+    "floors": [
+      "L1"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 1 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). Printed map: level 0 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "external-source",
+    "sourceNote": "madloba.info card updated 2026-09-24 with reviews from May 2026; alta.ge itself returned 403. Seen 2026-12-19. alta.ge refuses automated reads, so the basis stays external-source. Landing 0.9 source: madloba.info, განახლდა 2026-09-24. Shown on the centre's printed map.",
+    "researchNotes": "",
+    "hoursMode": "unknown",
+    "hoursNote": "madloba.info card: 10:00-21:00; days not given in the research report.",
+    "phone": "*3838",
+    "contactBasis": "tenant-site",
+    "contactNote": "From alta.ge/branches as recorded in landing 0.9 (review-v9.md). Not test-called.",
+    "website": "https://alta.ge/branches"
+  },
+  {
+    "slug": "metromart",
+    "name": "Metromart",
+    "aliases": [
+      "metro mart",
+      "მეტრო მარტი",
+      "მეტრომარტი",
+      "Metro Mart"
+    ],
+    "categorySlug": "electronics-appliances",
+    "tagline": {
+      "ka": "ელექტრონიკა და საყოფაცხოვრებო ტექნიკა",
+      "en": "Electronics and home appliances"
+    },
+    "logoFile": "metromart.jpg",
+    "floors": [
+      "L1"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 1 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). Printed map: level 0 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "tenant-site",
+    "sourceNote": "metromart.ge/shops lists the branch; seen 2026-12-19. Landing 0.9 source: metromart.ge/shops. Shown on the centre's printed map.",
+    "researchNotes": "",
+    "hoursMode": "custom",
+    "customWeekly": [
+      {
+        "day": "mon",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "tue",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "wed",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "thu",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "fri",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "sat",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "sun",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      }
+    ],
+    "hoursBasis": "tenant-site",
+    "hoursNote": "Landing 0.9: 10:00-20:00 daily from metromart.ge/ka_GE/shops. metromart.ge/shops: 10:00-20:00; days not given in the research report.",
+    "phone": "0322 000 555",
+    "contactBasis": "tenant-site",
+    "email": "info@metromart.ge",
+    "contactNote": "From metromart.ge/ka_GE/shops as recorded in landing 0.9 (review-v9.md). Not test-called.",
+    "phoneLabel": {
+      "ka": "ცხელი ხაზი",
+      "en": "Hotline"
+    },
+    "website": "https://metromart.ge/ka_GE/shops"
+  },
+  {
+    "slug": "megatechnica",
+    "name": "Megatechnica",
+    "aliases": [
+      "megatechnic",
+      "მეგატექნიკა",
+      "Megatechnic"
+    ],
+    "categorySlug": "electronics-appliances",
+    "tagline": {
+      "ka": "საყოფაცხოვრებო ტექნიკა",
+      "en": "Home appliances"
+    },
+    "logoFile": "megatechnic.jpg",
+    "floors": [
+      "L3"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 3 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). Printed map: level 3 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "tenant-site",
+    "sourceNote": "megatechnica.ge/ka/shops (copyright 2026) lists the branch; seen 2026-12-19. Landing 0.9 source: megatechnica.ge/ka/shops (წაკითხულია 2026-12-19). Shown on the centre's printed map.",
+    "researchNotes": "",
+    "hoursMode": "unknown",
+    "hoursNote": "megatechnica.ge/ka/shops: 10:00-20:00 on weekdays, Saturday and Sunday (2026-12-19). The content session recorded hours here; landing 0.9 shows none, so none are set.",
+    "website": "https://www.megatechnica.ge/ka/shops"
+  },
+  {
+    "slug": "biblusi",
+    "name": "Biblusi",
+    "aliases": [
+      "biblus",
+      "ბიბლუსი",
+      "Biblus"
+    ],
+    "categorySlug": "books-stationery",
+    "tagline": {
+      "ka": "წიგნები და საკანცელარიო ნივთები",
+      "en": "Books and stationery"
+    },
+    "logoFile": "biblus.jpg",
+    "floors": [
+      "L3"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 3 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). The brand writes \"3 სართული\"; the old map has 3. Printed map: level 3 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "tenant-site",
+    "sourceNote": "biblusi.ge/contact lists the branch, but the page footer says 2021; seen 2026-12-19. Landing 0.9 source: biblusi.ge/contact. Shown on the centre's printed map.",
+    "researchNotes": "",
+    "floorPublicNote": {
+      "ka": "სართულს ბრენდიც ადასტურებს.",
+      "en": "The brand states the same floor."
+    },
+    "hoursMode": "custom",
+    "customWeekly": [
+      {
+        "day": "mon",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "19:00"
+          }
+        ]
+      },
+      {
+        "day": "tue",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "19:00"
+          }
+        ]
+      },
+      {
+        "day": "wed",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "19:00"
+          }
+        ]
+      },
+      {
+        "day": "thu",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "19:00"
+          }
+        ]
+      },
+      {
+        "day": "fri",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "19:00"
+          }
+        ]
+      },
+      {
+        "day": "sat",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "19:00"
+          }
+        ]
+      },
+      {
+        "day": "sun",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "19:00"
+          }
+        ]
+      }
+    ],
+    "hoursBasis": "tenant-site",
+    "hoursNote": "Landing 0.9: 10:00-19:00 daily from biblusi.ge/contact. biblusi.ge/contact: 10:00-19:00; days not given in the research report.",
+    "phone": "+995 577 01 29 55",
+    "contactBasis": "tenant-site",
+    "email": "tsentrali@biblusi.ge",
+    "contactNote": "From biblusi.ge/contact as recorded in landing 0.9 (review-v9.md). Not test-called. From the brand's own store page, read by the content session on 2026-12-19. Not test-called.",
+    "website": "https://biblusi.ge/contact"
+  },
+  {
+    "slug": "terranova",
+    "name": "Terranova",
+    "aliases": [
+      "ტერანოვა"
+    ],
+    "categorySlug": "clothing-accessories",
+    "tagline": {
+      "ka": "ტანსაცმელი და აქსესუარები",
+      "en": "Clothing and accessories"
+    },
+    "logoFile": "logos-2025/terranova.png",
+    "floors": [
+      "L2"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 2 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). Printed map: level 1 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "tenant-site",
+    "sourceNote": "gtex.ge/contact, the brand operator's site (footer 2024), lists the store; seen 2026-12-19. Landing 0.9 source: gtex.ge/contact. Shown on the centre's printed map.",
+    "researchNotes": "Logo replaced on 2026-12-22; the earlier logo came from the old site.",
+    "hoursMode": "unknown",
+    "phone": "+995 577 29 59 64",
+    "contactBasis": "tenant-site",
+    "contactNote": "From www.gtex.ge/contact as recorded in landing 0.9 (review-v9.md). Not test-called. From the brand's own store page, read by the content session on 2026-12-19. Not test-called.",
+    "website": "https://www.gtex.ge/contact"
+  },
+  {
+    "slug": "gold-market",
+    "name": "Gold Market",
+    "localName": {
+      "ka": "ოქროს ბირჟა",
+      "en": "Gold Market"
+    },
+    "aliases": [
+      "gold market",
+      "ოქროს ბაზარი"
+    ],
+    "categorySlug": "jewellery",
+    "tagline": {
+      "ka": "ძვირფასეულობა",
+      "en": "Jewellery"
+    },
+    "logoFile": "gold_market.jpg",
+    "floors": [
+      "L0"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 0 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). Printed map: level -1 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "external-source",
+    "sourceNote": "Google review of 2026-07-18 via wanderlog.com/place/details/1807463; Yandex reviews from 2024. Landing 0.9 source: მომხმარებლის შეფასება, 2026 წლის ივლისი. Shown on the centre's printed map.",
+    "researchNotes": "The old site uses two Georgian forms: ოქროს ბირჟა (logo text) and ოქროს ბაზარი (shop map). A 2010 sign reads ოქროს სამყარო / Gold Universe; a 2026 review says ოქროს ბირჟა. Name to settle with the owner. Printed map: the legend reads \"ოქროს ბირჟა / GOLD MARKET\".",
+    "hoursMode": "unknown"
+  },
+  {
+    "slug": "hotel-tbilisi-central",
+    "name": "Hotel Tbilisi Central",
+    "aliases": [
+      "სასტუმრო თბილისი ცენტრალი",
+      "მგზავრები",
+      "hotel",
+      "Hotel Tbilisi Central by Mgzavrebi",
+      "Mgzavrebi",
+      "Hotel Tbilisi Central"
+    ],
+    "categorySlug": "hotel",
+    "tagline": {
+      "ka": "სასტუმრო",
+      "en": "Hotel"
+    },
+    "logoFile": "hotel_central.jpg",
+    "floors": [
+      "L5",
+      "L6"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 5, 6 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). Booking listings say 5th-6th floors; the old site's 2021 shop map agrees. Printed map: level 5 and 6 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "external-source",
+    "sourceNote": "Listed with live prices on Booking.com, Kayak and Priceline under this name at Station Square 2; seen 2026-12-19. Landing 0.9 source: მოქმედი ჯავშნის გვერდები. Shown on the centre's printed map.",
+    "researchNotes": "The 2021 facade frame shows a hotel banner reading 58 rooms, 24/7 front desk, free parking. Kayak lists free parking; rooms and front desk were not checked.",
+    "hoursMode": "unknown"
+  },
+  {
+    "slug": "ceyo",
+    "name": "Ceyo",
+    "aliases": [
+      "სეიო"
+    ],
+    "categorySlug": "clothing-accessories",
+    "tagline": {
+      "ka": "ფეხსაცმელი",
+      "en": "Footwear"
+    },
+    "logoFile": "ceyo.jpg",
+    "floors": [
+      "L1"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 1 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). Printed map: level 0 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "legacy-site",
+    "sourceNote": "Old site only: logo on the tbilisicentral.ge home page and its Georgian shop map (file dated 2021-12-27). Shown on the centre's printed map.",
+    "researchNotes": "Lead: listed on city24.ge (undated).",
+    "hoursMode": "unknown"
+  },
+  {
+    "slug": "madame-coco",
+    "name": "Madame Coco",
+    "aliases": [
+      "მადამ კოკო"
+    ],
+    "categorySlug": "home-everyday",
+    "tagline": {
+      "ka": "სახლის აქსესუარები და ტექსტილი",
+      "en": "Home accessories and textiles"
+    },
+    "logoFile": "madame-coco.jpg",
+    "floors": [
+      "L1"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 1 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). Printed map: level 0 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "legacy-site",
+    "sourceNote": "Old site only: logo on the tbilisicentral.ge home page and its Georgian shop map (file dated 2021-12-27). Shown on the centre's printed map.",
+    "researchNotes": "Category chosen by the content session; the old map files it under clothing and accessories. Printed map: drawn on level 0 in a corner of the Kontakt area, but missing from the legend.",
+    "hoursMode": "unknown"
+  },
+  {
+    "slug": "tbc-bank",
+    "name": "TBC Bank",
+    "aliases": [
+      "თიბისი ბანკი",
+      "თიბისი",
+      "TBC"
+    ],
+    "categorySlug": "services",
+    "tagline": {
+      "ka": "საბანკო მომსახურება",
+      "en": "Banking services"
+    },
+    "logoFile": "tbc_bank.jpg",
+    "floors": [
+      "L1"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 1 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). Printed map: level 0 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "legacy-site",
+    "sourceNote": "Old site only: logo on the tbilisicentral.ge home page and its Georgian shop map (file dated 2021-12-27). Shown on the centre's printed map.",
+    "researchNotes": "Lead: 08.ge lists TBC Bank service centre N10 at this address (undated).",
+    "hoursMode": "unknown"
+  },
+  {
+    "slug": "beko",
+    "name": "Beko",
+    "aliases": [
+      "ბეკო"
+    ],
+    "categorySlug": "electronics-appliances",
+    "tagline": {
+      "ka": "საყოფაცხოვრებო ტექნიკა",
+      "en": "Home appliances"
+    },
+    "logoFile": "logos-2025/beko.png",
+    "floors": [
+      "L1"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 1 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). Printed map: level 0 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "legacy-site",
+    "sourceNote": "Old site only: logo on the tbilisicentral.ge home page and its Georgian shop map (file dated 2021-12-27). Shown on the centre's printed map.",
+    "researchNotes": "Logo replaced on 2026-12-22; the earlier logo came from the old site.",
+    "hoursMode": "unknown"
+  },
+  {
+    "slug": "penti",
+    "name": "Penti",
+    "aliases": [
+      "პენტი"
+    ],
+    "categorySlug": "clothing-accessories",
+    "tagline": {
+      "ka": "თეთრეული და აქსესუარები",
+      "en": "Underwear and accessories"
+    },
+    "logoFile": "penti.jpg",
+    "floors": [
+      "L2"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 2 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). Printed map: level 1 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "legacy-site",
+    "sourceNote": "Old site only: logo on the tbilisicentral.ge home page and its Georgian shop map (file dated 2021-12-27). Shown on the centre's printed map.",
+    "researchNotes": "Not found in the brand's official list, 2026-12-19: the operator's store list on gtex.ge (footer 2024) shows no Penti store in this building, also when read with JavaScript. A negative signal, not proof of leaving. Landing data marks this tenant as doubtful: presence not supported by a 2026 source.",
+    "hoursMode": "unknown",
+    "reviewOn": "2027-01-15"
+  },
+  {
+    "slug": "flo",
+    "name": "Flo",
+    "aliases": [
+      "ფლო"
+    ],
+    "categorySlug": "clothing-accessories",
+    "tagline": {
+      "ka": "ფეხსაცმელი და აქსესუარები",
+      "en": "Footwear and accessories"
+    },
+    "logoFile": "logos-2025/flo.png",
+    "floors": [
+      "L2",
+      "L3"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 2, 3 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). The old site's Georgian shop map (file dated 2021-12-27) shows Flo on floors 2 and 3. Printed map: level 1 and 3 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "legacy-site",
+    "sourceNote": "Old site only: logo on the tbilisicentral.ge home page and its Georgian shop map (file dated 2021-12-27). Shown on the centre's printed map.",
+    "researchNotes": "Named in a Yandex review of about 2024. Logo replaced on 2026-12-22; the earlier logo came from the old site.",
+    "hoursMode": "unknown"
+  },
+  {
+    "slug": "lotus",
+    "name": "Lotus",
+    "aliases": [
+      "ლოტუსი"
+    ],
+    "categorySlug": "services",
+    "tagline": {
+      "ka": "ესთეტიკური მედიცინის ცენტრი",
+      "en": "Aesthetic medicine centre"
+    },
+    "logoFile": "logos-2025/lotus-centre.png",
+    "floors": [
+      "L2"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 2 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). Printed map: level 1 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "legacy-site",
+    "sourceNote": "Old site only: logo on the tbilisicentral.ge home page and its Georgian shop map (file dated 2021-12-27). Shown on the centre's printed map.",
+    "researchNotes": "The one-line summary follows the logo: \"ლოტუსი · ესთეტიკური მედიცინის ცენტრი\", \"LOTUS Aesthetic Medicine Center\". The old map files it under services.",
+    "hoursMode": "unknown"
+  },
+  {
+    "slug": "lc-waikiki",
+    "name": "LC Waikiki",
+    "aliases": [
+      "ელ სი ვაიკიკი",
+      "lcw",
+      "ელსივაიკიკი",
+      "LCW"
+    ],
+    "categorySlug": "clothing-accessories",
+    "tagline": {
+      "ka": "ტანსაცმელი და აქსესუარები",
+      "en": "Clothing and accessories"
+    },
+    "logoFile": "lc_waikiki.jpg",
+    "floors": [
+      "L2"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 2 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). Printed map: level 1 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "legacy-site",
+    "sourceNote": "Old site only: logo on the tbilisicentral.ge home page and its Georgian shop map (file dated 2021-12-27). Shown on the centre's printed map.",
+    "researchNotes": "Lead: the branch has its own Facebook page and a yell.ge entry; the official sites returned 403.",
+    "hoursMode": "unknown",
+    "phone": "+995 322 500 529",
+    "contactBasis": "tenant-site",
+    "contactNote": "From www.lcwaikiki.ge/dakhmareba/kontakti as recorded in landing 0.9 (review-v9.md). Not test-called.",
+    "phoneLabel": {
+      "ka": "მხარდაჭერა",
+      "en": "Support"
+    },
+    "website": "https://www.lcwaikiki.ge/dakhmareba/kontakti"
+  },
+  {
+    "slug": "vestel",
+    "name": "Vestel",
+    "aliases": [
+      "ვესტელი"
+    ],
+    "categorySlug": "electronics-appliances",
+    "tagline": {
+      "ka": "ელექტრონიკა და საყოფაცხოვრებო ტექნიკა",
+      "en": "Electronics and home appliances"
+    },
+    "logoFile": "vestel.jpg",
+    "floors": [
+      "L3"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 3 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). Printed map: level 3 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "legacy-site",
+    "sourceNote": "Old site only: logo on the tbilisicentral.ge home page and its Georgian shop map (file dated 2021-12-27). Not in the centre as of 2026-12-21. Kept as a closed record; closed records are not shown on the site.",
+    "researchNotes": "Not found in the brand's official list, 2026-12-19: an earlier plain read of Vestel's contacts page showed three Tbilisi addresses, none at Station Square; the page could not be re-read (the site serves a wrong TLS certificate). A negative signal, not proof of leaving. Landing data marks this tenant as doubtful: presence not supported by a 2026 source.",
+    "hoursMode": "unknown",
+    "phone": "0322 19 00 00",
+    "contactBasis": "tenant-site",
+    "contactNote": "From vestel.ge/menu/contacts as recorded in landing 0.9 (review-v9.md). Not test-called.",
+    "phoneLabel": {
+      "ka": "სერვისცენტრი",
+      "en": "Service centre"
+    },
+    "website": "https://vestel.ge/menu/contacts",
+    "lifecycle": "closed"
+  },
+  {
+    "slug": "manamo",
+    "name": "Manamo Home",
+    "aliases": [
+      "მანამო",
+      "მანამო ჰოუმ",
+      "Manamo",
+      "manamo home"
+    ],
+    "categorySlug": "home-everyday",
+    "tagline": {
+      "ka": "სახლის ტექსტილი",
+      "en": "Home textiles"
+    },
+    "logoFile": "logos-2025/manamo-home.png",
+    "floors": [],
+    "floorsBasis": null,
+    "floorsNote": "Map label 3 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27). Printed map: level 3 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it. No floor is stored since 2026-12-22: the present place is not confirmed.",
+    "verified": false,
+    "basis": "legacy-site",
+    "sourceNote": "Old site only: logo on the tbilisicentral.ge home page and its Georgian shop map (file dated 2021-12-27).",
+    "researchNotes": "The old map describes it as clothing and household goods. The present place is to be confirmed.",
+    "hoursMode": "custom",
+    "customWeekly": [
+      {
+        "day": "mon",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "tue",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "wed",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "thu",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "fri",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "sat",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "sun",
+        "closed": false,
+        "intervals": [
+          {
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      }
+    ],
+    "hoursBasis": "tenant-site",
+    "hoursNote": "Landing 0.9: 10:00-20:00 daily from manamo.ge/stores.",
+    "phone": "+995 577 01 10 18",
+    "contactBasis": "tenant-site",
+    "contactNote": "From manamo.ge/stores as recorded in landing 0.9 (review-v9.md). Not test-called.",
+    "website": "https://manamo.ge/stores",
+    "reviewOn": "2026-12-24"
+  },
+  {
+    "slug": "mumuso",
+    "name": "Mumuso",
+    "aliases": [
+      "მუმუსო",
+      "მამუსო"
+    ],
+    "categorySlug": "home-everyday",
+    "tagline": {
+      "ka": "ყოველდღიური ნივთები",
+      "en": "Everyday goods"
+    },
+    "logoFile": "mamuso.jpg",
+    "floors": [
+      "L3"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 3 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). From the old site's Georgian shop map (file dated 2021-12-27).",
+    "verified": false,
+    "basis": "legacy-site",
+    "sourceNote": "Old site only: logo on the tbilisicentral.ge home page and its Georgian shop map (file dated 2021-12-27).",
+    "researchNotes": "Category chosen by the content session; the old map files it under clothing and accessories. The old site spells the Georgian name two ways. Not on the centre's printed map. Presence to be confirmed.",
+    "hoursMode": "unknown",
+    "reviewOn": "2026-12-24"
+  },
+  {
+    "slug": "central-food-station",
+    "name": "Central Food Station",
+    "aliases": [
+      "კვების სადგური",
+      "ფუდკორტი",
+      "კაფე",
+      "ცენტრალის საკვების სადგური",
+      "ცენტრალის კაფე",
+      "Cafe Central",
+      "Central Cafe"
+    ],
+    "categorySlug": "food",
+    "tagline": {
+      "ka": "კვების სივრცე",
+      "en": "Food court"
+    },
+    "logoFile": "central_food_station.jpg",
+    "floors": [
+      "L4"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 4 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md). Floor 4 on the old site's 2021 shop map; visitor reviews place dining on the 3rd floor. Printed map: level 4 on the centre's printed map. That map numbers the levels -1, 0, 1, 3, 4 and the hotel 5, 6; the stored floor labels now follow it.",
+    "verified": false,
+    "basis": "legacy-site",
+    "sourceNote": "Old site only: logo on the tbilisicentral.ge home page and its Georgian shop map (file dated 2021-12-27). Shown on the centre's printed map.",
+    "researchNotes": "The name is not confirmed by any 2026 source. A food court on an upper floor is confirmed by reviews and guides of 2024 to 2026; one guide of November 2026 says it opens at 10:00. Printed map: the sign drawn on level 4 reads \"Central Food Station\"; the legend calls it \"ცენტრალის კაფე / CAFE CENTRAL (FOOD STATION)\".",
+    "hoursMode": "unknown"
+  },
+  {
+    "slug": "home-is",
+    "name": "Home is",
+    "aliases": [
+      "ჰოუმ იზ",
+      "ჰოუ იზ",
+      "homeis"
+    ],
+    "categorySlug": "home-everyday",
+    "tagline": {
+      "ka": "სახლის აქსესუარები",
+      "en": "Home accessories"
+    },
+    "logoFile": "homeis.jpg",
+    "floors": [
+      "L1"
+    ],
+    "floorsBasis": "legacy-site",
+    "floorsNote": "Map label 1 from the centre's own shop map (tbilisicentral.ge/static/malls/centrali_geo.json, undated; see docs/landing-v9/review-v9.md).",
+    "verified": false,
+    "basis": "legacy-site",
+    "sourceNote": "Listed among the 23 logos on the centre's public page (landing 0.9, review-v9.md).",
+    "researchNotes": "Not on the centre's printed map. Presence to be confirmed.",
+    "hoursMode": "unknown",
+    "reviewOn": "2026-12-24"
+  },
+  {
+    "slug": "daiso",
+    "name": "Daiso",
+    "aliases": [
+      "დაისო",
+      "დაისო იაპონია",
+      "Daiso Japan",
+      "DAISO JAPAN"
+    ],
+    "categorySlug": "home-everyday",
+    "tagline": {
+      "ka": "ყოველდღიური ნივთები",
+      "en": "Everyday goods"
+    },
+    "logoFile": "logos-2025/daiso.png",
+    "floors": [],
+    "floorsBasis": null,
+    "floorsNote": "Not confirmed. No floor is stored until it is.",
+    "verified": false,
+    "basis": "owner",
+    "sourceNote": "Entered on 2026-12-22.",
+    "researchNotes": "Entered on 2026-12-22; not yet checked by staff. Floor, hours and phone are to be confirmed. Category and one-line summary were chosen when the record was entered.",
+    "hoursMode": "unknown",
+    "hoursNote": "Trade press of 2026-10-07 gives 10:00-22:00 as planned hours. Not stored as hours: a plan from an outside source.",
+    "reviewOn": "2026-12-24"
+  },
+  {
+    "slug": "merab-dvalishvili-mma-academy",
+    "name": "Merab Dvalishvili MMA Academy",
+    "aliases": [
+      "მერაბის დარბაზი",
+      "მერაბ დვალიშვილის დარბაზი",
+      "მერაბ დვალიშვილი",
+      "MMA აკადემია",
+      "სპორტული დარბაზი",
+      "Merab",
+      "gym",
+      "MMA"
+    ],
+    "categorySlug": "services",
+    "tagline": {
+      "ka": "MMA აკადემია",
+      "en": "MMA academy"
+    },
+    "floors": [],
+    "floorsBasis": null,
+    "floorsNote": "Not confirmed. No floor is stored until it is.",
+    "verified": false,
+    "basis": "owner",
+    "sourceNote": "Entered on 2026-12-22.",
+    "researchNotes": "Entered on 2026-12-22; not yet checked by staff. The public name, logo, floor, hours and contact are to be confirmed before this record is published.",
+    "hoursMode": "unknown",
+    "reviewOn": "2026-12-24"
+  }
+]
