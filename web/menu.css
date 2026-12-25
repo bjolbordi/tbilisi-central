@@ -13,7 +13,7 @@
 [data-look] .bar h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 [data-look] .bar .brand{display:flex;align-items:center}
 [data-look] .bar .round{margin:0;width:auto;padding:0 22px 0 17px;gap:9px;font-size:15px;font-weight:600;background:#fff9e8;border-color:#fff9e8;color:var(--deep)}
-[data-look] .bar .round:hover{background:var(--mint);border-color:var(--mint);color:var(--deep)}
+@media(hover:hover){[data-look] .bar .round:hover{background:var(--mint);border-color:var(--mint);color:var(--deep)}}
 [data-look] .bar .round svg{width:20px;height:20px;stroke-width:2}
 
 /* the ground */
@@ -31,7 +31,7 @@
 .formPicker{display:flex;gap:2px;margin-left:auto;padding:4px;border:1px solid var(--line);border-radius:40px;background:#0b1e3899}
 .formPicker button{min-height:40px;padding:0 15px 0 11px;gap:8px;border-radius:30px;font-size:13px;font-weight:600;color:#c8d6e6}
 .formPicker svg{width:20px;height:18px;fill:currentColor}
-.formPicker button:hover{color:#fff}
+@media(hover:hover){.formPicker button:hover{color:#fff}}
 .formPicker button[aria-pressed=true]{background:#ffda6122;color:var(--mint)}
 .formPicker+.round{margin-left:0}
 [data-look] .formPicker{margin-right:auto}
@@ -140,7 +140,7 @@ i.column{background:linear-gradient(#274565,#10263f)}
 @keyframes stopIn{from{opacity:0;transform:translateX(-18px)}}
 .stop:before{content:"";box-sizing:border-box;position:absolute;left:calc(var(--x) - 11px);top:50%;width:22px;height:22px;margin-top:-11px;border:5px solid var(--mint);border-radius:50%;background:var(--night)}
 .stop b{font-size:clamp(28px,5.8vh,62px);color:#ffffffa6;transition:color .3s}
-.stop.on b,.stop:hover b{color:#fff}
+.stop.on b{color:#fff}@media(hover:hover){.stop:hover b{color:#fff}}
 #panel[data-look] .stop img{display:none}
 .stop:focus-visible b{text-decoration:underline;text-decoration-color:var(--mint);text-decoration-thickness:4px;text-underline-offset:8px}
 .terminus{display:flex;align-items:center}

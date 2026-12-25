@@ -6,7 +6,7 @@ button,a,summary{cursor:pointer}
 button,a,.controls,nav,header,footer,.bar,#progress,small,summary{display:flex;align-items:center;gap:12px}
 button,a{border:none;padding:0;background:none;text-decoration:none;transition:background .25s,color .25s,transform .25s}
 button{min-height:44px;justify-content:center}
-button:hover,a:hover,summary:hover{color:var(--mint)}
+@media(hover:hover){button:hover,a:hover,summary:hover{color:var(--mint)}}
 :focus-visible{outline:3px solid var(--mint);outline-offset:3px}
 .icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.55;flex:none}
 [hidden]{display:none}
@@ -17,12 +17,12 @@ header{top:3.7vh}
 nav{position:absolute;left:50%;transform:translateX(-50%);gap:3vw;font-size:14px;font-weight:500}
 nav button{position:relative}
 nav button:after{content:"";position:absolute;bottom:0;width:0;height:1px;background:var(--mint);transition:width .3s}
-nav button:hover:after{width:100%}
+@media(hover:hover){nav button:hover:after{width:100%}}
 .round,.menu,.pill{height:50px;border-radius:50px}
 .round{width:50px;border:1px solid #ffffff70;background:#13233820;backdrop-filter:blur(10px)}
 .menu,.pill{background:#fff;color:var(--dark);padding:0 24px;font-weight:600}
 .menu i{width:21px;height:8px;border-block:1.8px solid}
-.menu:hover,.pill:hover,.round:hover{background:var(--mint);color:var(--dark);transform:translateY(-2px)}
+@media(hover:hover){.menu:hover,.pill:hover,.round:hover{background:var(--mint);color:var(--dark);transform:translateY(-2px)}}
 main{height:500vh}
 #stage,.frame,.shade,.frame img,#frames{position:fixed;inset:0;overflow:hidden;pointer-events:none}
 .frame,.frame img,.shade,#frames{position:absolute}
@@ -47,12 +47,12 @@ article p{font-size:clamp(15px,1.27vw,22px);line-height:1.6;max-width:420px}
 .location svg:first-child{color:var(--mint);width:18px}
 .location svg:last-child{width:16px}
 .pill{margin-top:25px;background:var(--mint)}
-.pill:hover{background:white}
+@media(hover:hover){.pill:hover{background:white}}
 footer,.source{pointer-events:auto}
 footer{bottom:6.7vh;justify-content:space-between}
 #enter{gap:18px;font-size:17px}
 #enter .round{display:grid;place-items:center;width:66px;height:66px;background:var(--mint);color:var(--dark);border:0;transition:transform .35s}
-#enter:hover .round{transform:translateY(5px)}
+@media(hover:hover){#enter:hover .round{transform:translateY(5px)}}
 #enter svg{width:29px;height:29px}
 [data-scene="4"] #enter svg,[data-step="-1"] svg{transform:rotate(180deg)}
 #progress{position:absolute;left:50%;transform:translateX(-50%);font:13px Arial;gap:5px;color:#fffb}
@@ -60,7 +60,7 @@ footer{bottom:6.7vh;justify-content:space-between}
 #progress button{width:4vw;background:linear-gradient(#fff5,#fff5) center/100% 2px no-repeat}
 #progress button:last-of-type{margin-right:10px}
 #progress span{width:100%;height:2px;background:var(--mint);transform-origin:left}
-#progress button:hover{background-size:100% 5px}
+@media(hover:hover){#progress button:hover{background-size:100% 5px}}
 .source{bottom:.6vh;left:auto;font-size:11px;gap:6px;color:#fffc}
 .source svg{width:15px}
 html:has(dialog[open]){overflow:hidden}
@@ -74,7 +74,7 @@ dialog::backdrop{background:#03102088;backdrop-filter:blur(8px)}
 .route{justify-content:start;gap:22px;font-size:23px;animation:rise .45s calc(var(--i)*70ms) both}
 .route svg:first-child{color:var(--mint);width:32px;height:32px}
 .route svg:last-child,a svg:last-child,summary svg{margin-left:auto;transition:transform .3s}
-.route:hover svg:last-child{transform:translateX(6px)}
+@media(hover:hover){.route:hover svg:last-child{transform:translateX(6px)}}
 em{display:block;font:14px/1.7 "Noto Sans Georgian",sans-serif;color:#bdc9d3}
 dialog p,details{line-height:1.7;font-size:14px;color:#cedae6;margin:14px 0}
 details{margin:0}
@@ -154,15 +154,15 @@ article:not(.c0){text-shadow:0 2px 15px #030f1e}
 nav{gap:2.2vw;white-space:nowrap}
 nav button{gap:8px}
 nav svg{color:var(--mint);transition:transform .28s}
-nav button:hover svg{transform:translateY(-3px) rotate(-8deg)}
+@media(hover:hover){nav button:hover svg{transform:translateY(-3px) rotate(-8deg)}}
 @media(max-width:1110px){nav{display:none}}
 .shade:not(.wide){background:linear-gradient(#05142ddd,transparent 25%,transparent 66%,#031021c9),radial-gradient(ellipse 53% 45% at 10% 57%,#051427c7,transparent)}
 #frames{filter:saturate(1.04) brightness(1.08)}
 .tourBtn,#advance{background:linear-gradient(115deg,#bafff2,#6acbff 80%);box-shadow:0 6px 26px #07192644,inset 0 1px white;color:#122034;padding:7px 22px 7px 9px;border-radius:36px;font-weight:700;gap:11px}
 .tourBtn:after{content:"3D ტური"}
 .tourBtn svg{background:#14263c;color:#a0fff2;width:40px;height:40px;border-radius:50%;padding:9px;transition:transform .5s}
-.tourBtn:hover svg{transform:rotate(120deg)}
-.tourBtn:hover,#advance:hover{transform:translateY(-3px);color:#000}
+@media(hover:hover){.tourBtn:hover svg{transform:rotate(120deg)}}
+@media(hover:hover){.tourBtn:hover,#advance:hover{transform:translateY(-3px);color:#000}}
 #stage>.tourBtn{pointer-events:auto;position:absolute;right:calc(var(--pad) + 137px);bottom:calc(6.7vh + 6px);z-index:6}
 .field{display:flex;align-items:center;position:relative;background:#1a3349;border-radius:16px;border:1px solid #ffffff38;margin:12px 0;padding:0 15px;gap:12px;color:var(--mint)}
 .field:focus-within{border-color:var(--mint);box-shadow:0 0 0 3px #ffda6126}
@@ -175,15 +175,15 @@ option{color:#112538;background:white}
 select::picker-icon{display:none}
 select::picker(select){background:#18324a;border:1px solid #ffffff40;border-radius:16px;padding:7px;margin-top:6px}
 option{color:white;background:transparent;border-radius:10px;padding:12px}
-option:hover,option:focus,option:checked{background:#294861;color:var(--mint)}
+option:focus,option:checked{background:#294861;color:var(--mint)}@media(hover:hover){option:hover{background:#294861;color:var(--mint)}}
 }
 output{color:var(--mint);font-size:13px}
 [data-panel=menu]{background:radial-gradient(ellipse at top right,#244561,#091929 85%)}
 [data-panel=menu] .tourBtn{margin:12px 0;width:100%}
 .route{position:relative;padding-left:10px;border-radius:16px}
-.route:hover,.route:focus-visible{background:#ffffff0d;transform:translateX(4px)}
+.route:focus-visible{background:#ffffff0d;transform:translateX(4px)}@media(hover:hover){.route:hover{background:#ffffff0d;transform:translateX(4px)}}
 .route svg:first-child{transition:transform .4s}
-.route:hover svg:first-child{transform:rotate(-12deg) scale(1.12)}
+@media(hover:hover){.route:hover svg:first-child{transform:rotate(-12deg) scale(1.12)}}
 #tour{width:100%;background:#14263c;overflow:hidden;animation:none;touch-action:none;user-select:none}
 canvas{display:block;width:100%;height:100%;cursor:grab;outline:none!important}
 canvas:active{cursor:grabbing}
@@ -213,18 +213,18 @@ canvas:active{cursor:grabbing}
 @media(max-width:360px){#stops button{font-size:10px;padding:0 4px}}
 #alta{position:absolute;top:4%;right:4%;padding:8px 20px;border:1px solid #ffffffbc;border-radius:40px;background:#fff;color:#a62340;box-shadow:0 4px 22px #10102244}
 #alta span{font:bold 24px/1 Arial;letter-spacing:-1px}
-#alta:hover{background:#7df1df}
+@media(hover:hover){#alta:hover{background:#7df1df}}
 #alta[aria-pressed=true]{background:#a32240;color:white}
 @media(max-width:690px){#alta{top:calc(3% + 74px);font-size:12px;padding:6px 14px}#alta span{font-size:20px}}
 #detail{position:absolute;right:4%;bottom:calc(16% + 60px);background:#0a1e34e8;color:white;border-radius:28px;border:1px solid #ffffff85;padding:0 18px;gap:10px}
-#detail:hover{color:var(--mint)}
+@media(hover:hover){#detail:hover{color:var(--mint)}}
 #detail svg{width:18px}
 @media(max-width:700px){#detail{font-size:12px;padding:0 12px}}
 @media(max-height:520px){#detail{bottom:calc(22% + 49px)}}
 #mapToggle,#routes{position:absolute;left:4%;top:4%;border-radius:28px;background:#091c30ed;border:1px solid #ffffff55;color:#ffe682;padding:0 19px;box-shadow:0 8px 30px #0003}
 #routes{top:calc(4% + 55px);width:min(340px,92%);padding:14px 16px;z-index:5;max-height:69%;overflow:auto;touch-action:pan-y;border-radius:20px;backdrop-filter:blur(18px)}
 #routes button{width:100%;justify-content:space-between;padding:6px 10px;color:white;border-bottom:1px solid #fff2;font-size:14px;text-align:left}
-#routes button:hover,#routes button:focus-visible{background:#fff1;color:var(--mint)}
+#routes button:focus-visible{background:#fff1;color:var(--mint)}@media(hover:hover){#routes button:hover{background:#fff1;color:var(--mint)}}
 #routes small{letter-spacing:0;line-height:1.6;margin:8px}
 #mapToggle{z-index:2}
 #routes[hidden]{display:none}

@@ -81,6 +81,7 @@ project/
     style.css, finish.css, gold.css, site.css   დიზაინი, უცვლელი
     header.css     ზედა ზოლი "კარნიზი" (იხ. "ზედა ზოლი")
     storeys.css    სქროლის ბლოკები "სართულები" (იხ. "სქროლის ბლოკები")
+    phone.css      ტელეფონი: ღილაკების და ტექსტის ზომები, მობრუნებული ეკრანი; 900 px-დან ზემოთ არაფერს ცვლის
     menu.css       მენიუს სამი სრულეკრანიანი ფორმა (იხ. "მენიუს ფორმები")
     tours/1.0/     რეალისტური 3D ტური ცენტრის რუკის მიხედვით (იხ. "3D ტური" და იქაური README.md)
     tours/0.13/    Codex-ის 3D ტური ცენტრის რუკის მიხედვით, ბაიტ-ბაიტ გადმოტანილი
@@ -392,6 +393,7 @@ npm run test:tours    # 3D ტურის ნაგულისხმევი 
 | `test/ui/admin-ui.mjs` | 31-დან 31 ნაბიჯი |
 | `test/ui/site-ui.mjs` | 25-დან 25 ნაბიჯი |
 | `test/ui/site-routing.mjs` | 18-დან 18 ნაბიჯი |
+| `test/ui/site-phone.mjs` (2026-12-25) | 13-დან 13 ნაბიჯი |
 | `npm run test:admin` | 110-დან 110 (setup 16, lists 31, editor 63); იგივე 110 გადის ძველ admin-ზეც (`-- --vanilla`) |
 | `npm run test:landing` | 9-დან 9 სკრიპტი: paths გავიდა, site 52/52, smoke 123/123, routes 12/12, square 21/21, viewer 63/63, access 52/52, native 9/9; logos მხოლოდ სურათებს იღებს, შემოწმება არ აქვს |
 | `npm run test:tours` | ტური 1.0: 9-დან 9 სკრიპტი (places 96/96, frames 246/246, life 28/28, hands 26/26, lists 104 ადგილი და 96 გადასასვლელი, floors, planes, behind და seen უხარვეზოდ) |

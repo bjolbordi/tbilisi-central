@@ -27,5 +27,36 @@
 #mini text,#routes text{font-family:Arial,"Noto Sans Georgian",sans-serif;font-weight:700;fill:#fff;pointer-events:none}
 #tour #mini svg{background:#8fa0b0;border-radius:9px;width:100%;max-height:none;aspect-ratio:50/26;filter:none}
 #tour #routes .tcFloor>svg{width:100%;height:auto;max-height:min(30dvh,190px);filter:none}
-#tour #routes .tcFloor [data-item]:hover{filter:brightness(1.18)}
+@media(hover:hover){#tour #routes .tcFloor [data-item]:hover{filter:brightness(1.18)}}
 @media(prefers-reduced-motion:reduce){#tour #target{display:none}}
+
+/* ---- phones: text that can be read, areas a thumb can hit */
+#tour{-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+@media(max-width:790px){
+ #tour .hud span{font-size:11px}
+ #tour #mini{font-size:12px}
+ #tour .tcBody .routeHint,#tour #routes .tcFloor em,#tour #routes .tcPlace span em{font-size:13px}
+ #tour #routes .floorTabs button{min-height:44px}
+ #tour :is(#choices,#routes) .tcPlace{min-height:48px}
+ /* The five places share the bar by the length of their names, so that every name fits whole;
+    the highlight is then the button's own ground instead of one sliding under equal columns. */
+ #tour #stops{display:flex;gap:0}
+ #tour #stops:before{display:none}
+ #tour #stops button{flex:1 1 auto;padding:6px 5px;font-size:clamp(11px,3.05vw,13px);letter-spacing:-.015em}
+ #tour #stops button span{white-space:nowrap}
+ #tour #stops button[aria-current=true]{background:var(--sun);box-shadow:inset 0 1px #fff7,0 3px 15px #010a213b}
+}
+@media(max-width:370px){
+ #tour .hud span{font-size:10.5px}
+ #tour #stops{--gap:4px}
+ #tour #stops button{padding-inline:2px;letter-spacing:-.03em}
+}
+@media(max-height:540px) and (orientation:landscape) and (max-width:899px),(max-height:540px) and (orientation:landscape) and (pointer:coarse){
+ #tour .hud span{font-size:11px}
+ #tour .hud #zone,#tour #mapToggle,#tour #alta{font-size:13px}
+ #tour #advance,#tour #otherRide,#tour #detail{font-size:13px}
+ #tour #stops button{font-size:11.5px}
+}
+@media(max-height:540px) and (orientation:landscape) and (max-width:640px){#tour .hud #zone{font-size:12px}}
+/* The help on a touch screen: only what a finger can do, not the keys and the mouse. */
+@media(hover:none) and (pointer:coarse){#tour #guide .tcKeys,#tour #guide .tcKeys+p{display:none}}

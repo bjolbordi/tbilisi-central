@@ -1,9 +1,10 @@
 /* Additions made when the landing was joined to the admin. The design files (style.css, finish.css,
-   gold.css) are unchanged apart from one image path. */
+   gold.css) are unchanged apart from one image path and the guard
+   @media(hover:hover) around what a mouse lights up: on a phone it stayed lit after a tap. */
 
 /* language switch: a round button in the header on wide screens, a link in the menu everywhere */
 header .lang{justify-content:center;font-size:12px;font-weight:700;letter-spacing:.04em}
-header .lang:hover{background:var(--mint);color:var(--deep,#0a1b33);transform:translateY(-2px)}
+@media(hover:hover){header .lang:hover{background:var(--mint);color:var(--deep,#0a1b33);transform:translateY(-2px)}}
 .panelFoot .langLink{gap:8px;font-weight:600}
 @media(max-width:700px),(max-aspect-ratio:13/10){header .lang{display:none}}
 
@@ -26,3 +27,6 @@ header .lang:hover{background:var(--mint);color:var(--deep,#0a1b33);transform:tr
 
 /* The page is drawn by React into #root; the box itself takes no part in the layout. */
 #root{display:contents}
+
+/* Opening a shop closes the one before it; the list holds its place itself (ShopsPanel.js). */
+#results{overflow-anchor:none}

@@ -86,7 +86,7 @@ put('index.html', moved(`${base}/ka/`));
 put('404.html', `<!doctype html><html lang="ka"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow, noarchive"><title>404 | თბილისი ცენტრალი</title><style>body{margin:0;min-height:100vh;display:grid;place-content:center;padding:24px;background:#0a1827;color:#fff;font:16px/1.6 system-ui,sans-serif}h1{margin:0;font-size:30px}a{color:#ffd452}small{opacity:.7}</style><h1>გვერდი ვერ მოიძებნა</h1><p>Page not found</p><p><a href="${base}/ka/">მთავარი გვერდი</a> · <a href="${base}/en/">Home page</a></p><small>${NOTE.ka}<br>${NOTE.en}</small></html>\n`);
 put('robots.txt', 'User-agent: *\nDisallow: /\n');
 put('.nojekyll', '');
-put('preview.css', `#previewNote{position:fixed;z-index:6;left:var(--pad,24px);bottom:.9vh;margin:0;font-size:10.5px;line-height:1.3;letter-spacing:.01em;color:#ffffffb8;text-shadow:0 1px 3px #000c;pointer-events:none}\n@media(max-width:700px){#previewNote{left:0;right:0;bottom:3px;font-size:9.5px;text-align:center}}\n`);
+put('preview.css', `#previewNote{position:fixed;z-index:6;left:var(--pad,24px);bottom:.9vh;margin:0;font-size:11px;line-height:1.3;letter-spacing:.01em;color:#ffffffb8;text-shadow:0 1px 3px #000c;pointer-events:none}\n@media(max-width:700px){#previewNote{left:0;right:0;bottom:1px;font-size:11px;line-height:1.1;text-align:center}}\n`);
 
 // ---------------------------------------------------------------- the files
 

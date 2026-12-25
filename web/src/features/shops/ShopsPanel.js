@@ -5,6 +5,12 @@ import { useSite } from '../../lib/site.js';
 import { fill } from '../../lib/text.js';
 import { ShopCard } from './ShopCard.js';
 
+// Scrolls the panel so that the card starts right under the title bar, which stays in place above it.
+function keepInView(card) {
+  const panel = card.closest('dialog');
+  panel.scrollTop += card.getBoundingClientRect().top - panel.querySelector('.bar').getBoundingClientRect().bottom - 8;
+}
+
 // The shop list: search by name, filter by category, open one card at a time.
 // The category and the open card are part of the address (`category`, `slug`); a change is
 // reported through `onRefine`. The search words stay here: they are not part of the address.
@@ -21,14 +27,23 @@ export function ShopsPanel({ category, slug, onRefine }) {
   useEffect(() => {
     const card = list.current.querySelector('details[open]');
     if (!card) return;
-    card.scrollIntoView({ block: 'center' });
+    // In the middle if the whole card fits under the title bar; if not (a phone on its side), its top.
+    const panel = card.closest('dialog');
+    const room = panel.clientHeight - 2 * panel.querySelector('.bar').offsetHeight;
+    if (card.offsetHeight < room) card.scrollIntoView({ block: 'center' }); else keepInView(card);
     card.querySelector('summary').focus({ preventScroll: true });
   }, []);
 
   // <details> opens and closes by itself; this keeps one card open at a time and reports which.
   const onToggle = (e) => {
     const card = e.currentTarget;
-    if (card.open) for (const other of list.current.querySelectorAll('details[open]')) if (other !== card) other.open = false;
+    if (card.open) {
+      const before = card.getBoundingClientRect().top;
+      for (const other of list.current.querySelectorAll('details[open]')) if (other !== card) other.open = false;
+      // A tall card closing above would pull this one out from under the finger: hold it where it was.
+      const moved = card.getBoundingClientRect().top - before;
+      if (moved) card.closest('dialog').scrollTop += moved;
+    }
     const now = list.current.querySelector('details[open]');
     onRefine({ category, slug: now ? now.dataset.slug : '' });
   };

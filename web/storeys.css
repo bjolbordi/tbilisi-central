@@ -48,13 +48,13 @@
 /* the button into the section: a small storey, as the menu button of the bar */
 #stage[data-form=storeys] article :is(.pill,.location){--a:clamp(0,var(--k)*2.4 - 1,1);position:relative;isolation:isolate;display:inline-flex;align-items:center;gap:11px;box-sizing:border-box;min-height:50px;margin-top:20px;padding:4px 32px 4px 28px;font-size:clamp(15px,.98vw,19px);font-weight:600;line-height:1.3;color:#0a1b33;text-shadow:none;clip-path:inset(0 calc((1 - var(--a))*100%) 0 0)}
 #stage[data-form=storeys] article :is(.pill,.location):before{content:"";position:absolute;z-index:-1;inset:0;background:#fff9e8;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,12px 100%);transition:background .25s}
-#stage[data-form=storeys] article .pill:hover:before{background:var(--mint)}
+@media(hover:hover){#stage[data-form=storeys] article .pill:hover:before{background:var(--mint)}}
 #stage[data-form=storeys] article .pill .icon{color:#754706;transition:transform .35s var(--ease)}
-#stage[data-form=storeys] article .pill:hover .icon{transform:translateY(-2px) scale(1.12)}
+@media(hover:hover){#stage[data-form=storeys] article .pill:hover .icon{transform:translateY(-2px) scale(1.12)}}
 #stage[data-form=storeys] article .location{min-height:44px;font-size:14px;color:#fff}
 #stage[data-form=storeys] article .location .icon{width:19px;color:var(--mint)}
 #stage[data-form=storeys] article .location:before{background:linear-gradient(#10253ff0,#27456af0);box-shadow:inset 0 -2px var(--mint)}
-#stage[data-form=storeys] article .location:hover:before{background:linear-gradient(#1a3a5f,#335a88)}
+@media(hover:hover){#stage[data-form=storeys] article .location:hover:before{background:linear-gradient(#1a3a5f,#335a88)}}
 
 #stage[data-form=storeys] aside{display:block;position:absolute;box-sizing:border-box;font-size:15px;color:#fff}
 #stage[data-form=storeys] aside :is(div,span,p,b,em,small,a,button,i,img){box-sizing:border-box}
@@ -73,9 +73,9 @@
 #stage[data-form=storeys] .tier p{display:block;margin-top:2px;font-size:14px;line-height:1.4;color:#d3e0ee}
 #stage[data-form=storeys] .tier a{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;padding:2px 40px 11px;font-size:clamp(15px,.98vw,18px);font-weight:600;line-height:1.3;transition:color .2s}
 #stage[data-form=storeys] .tier .icon{color:var(--mint);transition:transform .35s var(--ease)}
-#stage[data-form=storeys] .tier a:hover{color:var(--mint)}
-#stage[data-form=storeys] .tier a:hover .icon{transform:translateY(-2px) scale(1.12)}
-#stage[data-form=storeys] .tier:has(a:is(:hover,:focus-visible,:active)):before{filter:brightness(1.28)}
+@media(hover:hover){#stage[data-form=storeys] .tier a:hover{color:var(--mint)}}
+@media(hover:hover){#stage[data-form=storeys] .tier a:hover .icon{transform:translateY(-2px) scale(1.12)}}
+@media(hover:hover){#stage[data-form=storeys] .tier:has(a:is(:hover,:focus-visible,:active)):before{filter:brightness(1.28)}}
 
 /* ---------- the shops: fronts under the canopy ---------- */
 #stage[data-form=storeys] .fronts{display:grid;filter:drop-shadow(0 20px 28px #02102480)}
@@ -105,22 +105,22 @@
 #stage[data-form=storeys] .sill .icon{position:relative;width:24px;height:24px;color:var(--mint);transition:color .2s;opacity:var(--b)}
 #stage[data-form=storeys] .name{flex:1;min-width:0;font-size:clamp(14px,1.18vw,18px);font-weight:700;line-height:1.25;letter-spacing:-.015em}
 #stage[data-form=storeys] .count{flex:none;min-width:30px;padding:4px 6px;font:700 14px/1.2 Arial,sans-serif;text-align:center;color:#0a1b33;background:var(--pane)}
-#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active){color:#0a1b33}
-#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active) .sill:before{transform:none}
-#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active) .sill .icon{color:#0a1b33}
-#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active) .count{color:#fff;background:#0a1b33}
-#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active) img{transform:scale(1.09)}
-#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active) .room:after{opacity:0}
-#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active) .lamps{opacity:1}
-#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active) .canopy:before{transform:scaleY(.62)}
+@media(hover:hover){#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active){color:#0a1b33}}
+@media(hover:hover){#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active) .sill:before{transform:none}}
+@media(hover:hover){#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active) .sill .icon{color:#0a1b33}}
+@media(hover:hover){#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active) .count{color:#fff;background:#0a1b33}}
+@media(hover:hover){#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active) img{transform:scale(1.09)}}
+@media(hover:hover){#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active) .room:after{opacity:0}}
+@media(hover:hover){#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active) .lamps{opacity:1}}
+@media(hover:hover){#stage[data-form=storeys] .bay:is(:hover,:focus-visible,:active) .canopy:before{transform:scaleY(.62)}}
 #stage[data-form=storeys] .bay:focus-visible{outline:3px solid #fff;outline-offset:0;z-index:4}
 /* the step in front of the shops */
 #stage[data-form=storeys] .step{--a:clamp(0,var(--k)*2.4 - 1.2,1);position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;padding:4px 34px 4px 30px;font-size:clamp(15px,.98vw,18px);font-weight:600;opacity:clamp(0,var(--a)*4,1);transform:translateY(calc((1 - var(--a))*-20px))}
 #stage[data-form=storeys] .step:before{content:"";position:absolute;z-index:-1;inset:0;background:var(--joints),linear-gradient(#335680,#1b3a5f 6px,#10253f);clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,14px 100%);transition:filter .3s}
 #stage[data-form=storeys] .step .icon{color:var(--mint);transition:transform .35s var(--ease)}
-#stage[data-form=storeys] .step:hover{color:var(--mint)}
-#stage[data-form=storeys] .step:hover:before{filter:brightness(1.25)}
-#stage[data-form=storeys] .step:hover .icon{transform:translateX(6px)}
+@media(hover:hover){#stage[data-form=storeys] .step:hover{color:var(--mint)}}
+@media(hover:hover){#stage[data-form=storeys] .step:hover:before{filter:brightness(1.25)}}
+@media(hover:hover){#stage[data-form=storeys] .step:hover .icon{transform:translateX(6px)}}
 
 /* ---------- the station: the board over the platform ---------- */
 #stage[data-form=storeys] .board{--a:clamp(0,var(--k)*1.9,1);position:relative;display:block;margin-bottom:12px;padding:0 12px 12px;background:var(--joints),linear-gradient(#27456a,#132a47);filter:drop-shadow(0 22px 26px #02102480);opacity:clamp(0,var(--k)*7,1);transform:translateY(calc((1 - var(--a))*-90px))}
@@ -137,9 +137,9 @@
 #stage[data-form=storeys] .rows a>span{flex:1;min-width:0}
 #stage[data-form=storeys] .rows b{font:700 25px/1 Arial,sans-serif;letter-spacing:.1em;color:var(--mint);font-variant-numeric:tabular-nums;transition:color .2s}
 #stage[data-form=storeys] .rows a:not(:has(b)):after{content:"";flex:none;position:relative;width:9px;height:9px;margin-right:5px;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg)}
-#stage[data-form=storeys] .rows a:is(:hover,:focus-visible,:active){color:#0a1b33}
-#stage[data-form=storeys] .rows a:is(:hover,:focus-visible,:active):before{transform:none}
-#stage[data-form=storeys] .rows a:is(:hover,:focus-visible,:active) :is(.icon,b){color:#0a1b33}
+@media(hover:hover){#stage[data-form=storeys] .rows a:is(:hover,:focus-visible,:active){color:#0a1b33}}
+@media(hover:hover){#stage[data-form=storeys] .rows a:is(:hover,:focus-visible,:active):before{transform:none}}
+@media(hover:hover){#stage[data-form=storeys] .rows a:is(:hover,:focus-visible,:active) :is(.icon,b){color:#0a1b33}}
 #stage[data-form=storeys] .rows a:focus-visible{outline-color:#0a1b33}
 /* the edge of the platform */
 #stage[data-form=storeys] .platform{position:absolute;left:0;right:0;top:100%;height:12px;background:radial-gradient(circle at 50% 50%,#a87a0b 0 2.4px,transparent 2.9px) 0 0/12px 12px,var(--mint);transform:scaleX(clamp(0,var(--k)*2.6 - .8,1));transform-origin:0 50%}
@@ -156,8 +156,8 @@
 #stage[data-form=storeys] .pillars button[data-past]:after{background-color:#ffd87380}
 #stage[data-form=storeys] .pillars button[aria-pressed=true]:after{background-color:var(--pane)}
 #stage[data-form=storeys] .pillars button[aria-pressed=true]:before{filter:brightness(1.3)}
-#stage[data-form=storeys] .pillars button[aria-pressed=true] span,#stage[data-form=storeys] .pillars button:hover span{color:var(--mint)}
-#stage[data-form=storeys] .pillars button:hover:before{filter:brightness(1.3)}
+#stage[data-form=storeys] .pillars button[aria-pressed=true] span{color:var(--mint)}@media(hover:hover){#stage[data-form=storeys] .pillars button:hover span{color:var(--mint)}}
+@media(hover:hover){#stage[data-form=storeys] .pillars button:hover:before{filter:brightness(1.3)}}
 /* the line under them, lit as far as the year in view */
 #stage[data-form=storeys] .rail{position:relative;z-index:1;display:block;height:12px;background:linear-gradient(#5b7ba0,#5b7ba0) 0 0/100% 4px no-repeat,repeating-linear-gradient(90deg,#8a6a43 0 8px,#0b1c31 8px 20px);transform:scaleX(clamp(0,var(--k)*2.6,1));transform-origin:0 50%}
 #stage[data-form=storeys] .rail:before{content:"";position:absolute;top:0;left:0;width:100%;height:4px;background:var(--mint);transform:scaleX(var(--at));transform-origin:0 50%;transition:transform .5s var(--ease)}

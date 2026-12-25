@@ -7,7 +7,7 @@
 #mini strong{color:var(--mint)}
 #mini svg,#routes>svg{width:100%;max-height:142px;grid-column:1/-1}
 #mini svg{max-height:114px}
-#mini:hover{border-color:var(--mint)}
+@media(hover:hover){#mini:hover{border-color:var(--mint)}}
 #routes{z-index:6;padding:12px 14px;max-height:78dvh;touch-action:pan-y}
 #routes>button,#routes details button{animation:none!important;min-height:42px;font-size:13px}
 #routes button i{width:12px;height:12px;border-radius:3px}
@@ -46,7 +46,7 @@
  #tour .hud{padding:4px 6px}
 }
 #otherRide{position:absolute;z-index:2;right:4%;bottom:calc(16% + 64px);padding:9px 20px;background:#0a1b33ea;border-radius:32px;border:1px solid #ffdb65b5;color:#ffdf75;font-size:14px;font-weight:650;box-shadow:0 5px 18px #06121f33}
-#otherRide:hover,#otherRide:focus-visible{color:#101d30;background:#ffdc68}
+#otherRide:focus-visible{color:#101d30;background:#ffdc68}@media(hover:hover){#otherRide:hover{color:#101d30;background:#ffdc68}}
 #tour #stops button{transition:none}
 @media(max-width:680px){#otherRide{font-size:12px;padding:8px 12px;bottom:calc(16% + 54px)}}
 @media(max-height:510px){#otherRide{bottom:calc(18% + 55px)}}

@@ -479,3 +479,26 @@ img { max-width: 100%; display: block; }
 @media print { .side, .top, .edit-bar .btn, .toasts { display: none !important; } .shell { display: block; } }
 .card-foot > .row { flex-wrap: wrap; gap: 10px; }
 .card-foot > .row > .grow { flex: 1 1 200px; }
+
+/* ----------------------------------------------------------------- phones */
+/* Nothing wider than the screen, areas a thumb can hit, and text in the fields large enough that an
+   iPhone does not zoom in on them. Windows from 900 px up are as they were. */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+@media (max-width: 899px) {
+  .stack { grid-template-columns: minmax(0, 1fr); }
+  .top { gap: 8px; }
+  .top > * { flex: none; }
+  .top .finder { flex: 1 1 0; min-width: 0; height: 44px; }
+  .finder .truncate { min-width: 0; }
+  .btn { min-height: 44px; }
+  .btn-icon, .top .btn-ghost { min-width: 44px; }
+  .btn-sm { min-height: 38px; }
+  .input, .select, .textarea, .slug-wrap .input { font-size: 16px; }
+  .input, .select { min-height: 44px; }
+  .chip { height: 40px; }
+  .seg button { height: 38px; }
+  .side { height: 100dvh; }
+  .side-link { height: 44px; }
+  .field-label { flex-wrap: wrap; }
+  .modal { max-height: calc(100dvh - 40px); }
+}

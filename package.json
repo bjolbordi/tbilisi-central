@@ -13,7 +13,7 @@
     "demo": "node --disable-warning=ExperimentalWarning src/server/demo.js",
     "seed": "node --disable-warning=ExperimentalWarning src/seed/seed.js",
     "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\"",
-    "test:ui": "node --disable-warning=ExperimentalWarning test/ui/admin-ui.mjs && node --disable-warning=ExperimentalWarning test/ui/site-ui.mjs && node --disable-warning=ExperimentalWarning test/ui/site-routing.mjs",
+    "test:ui": "node --disable-warning=ExperimentalWarning test/ui/admin-ui.mjs && node --disable-warning=ExperimentalWarning test/ui/site-ui.mjs && node --disable-warning=ExperimentalWarning test/ui/site-routing.mjs && node --disable-warning=ExperimentalWarning test/ui/site-phone.mjs",
     "test:admin": "node --disable-warning=ExperimentalWarning test/ui/admin-deep/run.mjs",
     "test:landing": "node --disable-warning=ExperimentalWarning test/landing/run.mjs",
     "test:tours": "node --disable-warning=ExperimentalWarning test/tours/run.mjs"
