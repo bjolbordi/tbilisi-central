@@ -130,6 +130,25 @@ while (queue.length) {
   }
 }
 
+// ---------------------------------------------------------------- a new version is a new address
+
+// The host lets browsers keep a file for ten minutes, and Safari keeps scripts longer. The styles
+// carry a version in their address already; here every script that another one imports gets one too,
+// through the page's import map, so that after an update nobody runs new pages with old scripts.
+const versionOf = (rel) => crypto.createHash('sha1').update(files.get(rel)).digest('hex').slice(0, 10);
+const scripts = Object.fromEntries([...files.keys()].filter((rel) => /^static\/.*\.js$/.test(rel)).sort().map((rel) => [`${base}/${rel}`, `${base}/${rel}?v=${versionOf(rel)}`]));
+for (const [rel, body] of files) {
+  let html = body.toString('utf8');
+  const map = rel.endsWith('.html') && /<script type="importmap">(.*?)<\/script>/s.exec(html)?.[1];
+  if (!map) continue;
+  const full = JSON.stringify({ imports: { ...JSON.parse(map).imports, ...scripts } });
+  html = swap(html, map, full, `${rel}: import map`);
+  html = swap(html, `'sha256-${importMapHash}'`, `'sha256-${crypto.createHash('sha256').update(full).digest('base64')}'`, `${rel}: policy`);
+  html = html.replace(/(<link rel="modulepreload" href=")([^"?]+)"/g, (all, start, u) => (scripts[u] ? `${start}${scripts[u]}"` : all));
+  html = swap(html, `/preview.css?v=${stamp}`, `/preview.css?v=${versionOf('preview.css')}`, `${rel}: preview.css`);
+  files.set(rel, Buffer.from(html));
+}
+
 // ---------------------------------------------------------------- what must not be in it
 
 const wrong = [];
