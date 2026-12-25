@@ -1,5 +1,5 @@
 header .lang{justify-content:center;font-size:12px;font-weight:700;letter-spacing:.04em}
-header .lang:hover{background:var(--mint);color:var(--deep,#0a1b33);transform:translateY(-2px)}
+@media(hover:hover){header .lang:hover{background:var(--mint);color:var(--deep,#0a1b33);transform:translateY(-2px)}}
 .panelFoot .langLink{gap:8px;font-weight:600}
 @media(max-width:700px),(max-aspect-ratio:13/10){header .lang{display:none}}
 #panel .notice{padding:14px 16px;border-radius:14px;background:#ffda6118;border:1px solid #ffda6155}
@@ -14,3 +14,4 @@ header .lang:hover{background:var(--mint);color:var(--deep,#0a1b33);transform:tr
 .notfound{padding-top:22vh}
 .logo .mono{font:800 17px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;color:#14233f}
 #root{display:contents}
+#results{overflow-anchor:none}

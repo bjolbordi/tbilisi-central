@@ -5,6 +5,11 @@ import { useSite } from '../../lib/site.js';
 import { fill } from '../../lib/text.js';
 import { ShopCard } from './ShopCard.js';
 
+function keepInView(card) {
+  const panel = card.closest('dialog');
+  panel.scrollTop += card.getBoundingClientRect().top - panel.querySelector('.bar').getBoundingClientRect().bottom - 8;
+}
+
 export function ShopsPanel({ category, slug, onRefine }) {
   const site = useSite();
   const { t, tenants } = site;
@@ -17,13 +22,20 @@ export function ShopsPanel({ category, slug, onRefine }) {
   useEffect(() => {
     const card = list.current.querySelector('details[open]');
     if (!card) return;
-    card.scrollIntoView({ block: 'center' });
+    const panel = card.closest('dialog');
+    const room = panel.clientHeight - 2 * panel.querySelector('.bar').offsetHeight;
+    if (card.offsetHeight < room) card.scrollIntoView({ block: 'center' }); else keepInView(card);
     card.querySelector('summary').focus({ preventScroll: true });
   }, []);
 
   const onToggle = (e) => {
     const card = e.currentTarget;
-    if (card.open) for (const other of list.current.querySelectorAll('details[open]')) if (other !== card) other.open = false;
+    if (card.open) {
+      const before = card.getBoundingClientRect().top;
+      for (const other of list.current.querySelectorAll('details[open]')) if (other !== card) other.open = false;
+      const moved = card.getBoundingClientRect().top - before;
+      if (moved) card.closest('dialog').scrollTop += moved;
+    }
     const now = list.current.querySelector('details[open]');
     onRefine({ category, slug: now ? now.dataset.slug : '' });
   };

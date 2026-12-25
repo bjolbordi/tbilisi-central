@@ -15,15 +15,15 @@
 #tour .hud #zone{font-size:15px;font-weight:650}
 #tour .hud span{font-size:11px;font-weight:500;letter-spacing:.015em}
 #tour .hud .round,#tour .tcHead button{border-radius:15px;border:1px solid #ffffff27;background:#ffffff0b;width:44px;height:44px;flex:none;min-height:44px}
-#tour .hud .round:hover,#tour .tcHead button:hover{background:var(--gold);color:var(--ink)}
-#tour .hud button:hover svg,#tour [data-dismiss]:hover svg{transform:scale(1.1)}
+@media(hover:hover){#tour .hud .round:hover,#tour .tcHead button:hover{background:var(--gold);color:var(--ink)}}
+@media(hover:hover){#tour .hud button:hover svg,#tour [data-dismiss]:hover svg{transform:scale(1.1)}}
 #tour #mapToggle,#tour #alta{top:calc(var(--top) + 4px);height:52px;border-radius:17px;padding:0 19px;gap:10px;font-size:14px;font-weight:600}
 #tour #mapToggle{left:var(--edge)}
 #tour #mapToggle .tcGlyph{color:var(--gold)}
-#tour #mapToggle:hover,#tour #mini:hover{border-color:var(--gold);transform:translateY(-2px)}
+@media(hover:hover){#tour #mapToggle:hover,#tour #mini:hover{border-color:var(--gold);transform:translateY(-2px)}}
 #tour #alta{right:var(--edge);border:1px solid #fff7;box-shadow:var(--shadow);background:#fffaf2;color:#a11b38}
 #tour #alta .tcGlyph{width:19px}
-#tour #alta:hover,#tour #alta[aria-pressed=true]{background:#a31d36;color:white}
+#tour #alta[aria-pressed=true]{background:#a31d36;color:white}@media(hover:hover){#tour #alta:hover{background:#a31d36;color:white}}
 #tour #mini{top:calc(var(--top) + 70px);right:var(--edge);width:clamp(176px,17vw,255px);border-radius:18px;gap:10px;padding:13px;font-size:12px}
 #mini strong{color:var(--gold);font-weight:650}
 #tour #mini span{text-align:right}
@@ -77,12 +77,12 @@
 #tour .tcBody h3:first-child{margin-top:0}
 #tour .tcBody p,#tour .tcBody em{color:#c6d3e6;font:inherit;font-size:13px;line-height:1.65}
 #tour #routes .tcFloor{background:#ffffff09;border:1px solid #ffffff24;display:grid;justify-content:stretch;border-radius:16px;padding:13px}
-#tour #routes .tcFloor:hover{border-color:#ffda6377}
+@media(hover:hover){#tour #routes .tcFloor:hover{border-color:#ffda6377}}
 #tour #routes .tcFloor span{display:flex;align-items:center;gap:9px;color:white;margin:0;line-height:1.4;font-family:inherit;font-size:15px;font-weight:600}
 #tour #routes .tcFloor>svg{max-height:100px;width:100%}
 #tour #routes .tcFloor em{font-size:12px}
 #tour :is(#choices,#routes) button.tcPlace{width:100%;display:flex;align-items:center;justify-content:flex-start;gap:12px;padding:9px 4px;border:0;border-bottom:1px solid #ffffff17;text-align:left;border-radius:0;color:white}
-#tour :is(#choices,#routes) button.tcPlace:hover{background:#ffffff0b;border-radius:10px}
+@media(hover:hover){#tour :is(#choices,#routes) button.tcPlace:hover{background:#ffffff0b;border-radius:10px}}
 #tour :is(#choices,#routes) .tcPlace span{margin:0;color:inherit;font:inherit;font-size:14px;font-weight:550}
 #tour .tcPlace em{display:block;font-size:11px;font-weight:400}
 #tour #routes .tcPlace i,#tour #choices .tcPlace i{color:var(--tone,var(--gold));width:37px;height:37px;border-radius:12px;background:#ffffff0d}
@@ -168,7 +168,7 @@
 #tour #routes .floorTabs button{flex:1 0 calc((100% - 18px) / 7)}
 #tour #routes .floorTabs button[data-level^=P]{flex-basis:calc((100% - 12px) / 5);background:#ffffff08;color:#c4d5ec}
 #tour #routes .floorTabs button[data-level][aria-pressed=true]{background:var(--sun);color:var(--ink)}
-#tour #routes .floorTabs button:hover{background:#ffffff20}
+@media(hover:hover){#tour #routes .floorTabs button:hover{background:#ffffff20}}
 #tour .tcBody .routeHint{font-size:12px;margin:0 0 4px;color:#c7d6e5}
 #tour .tcPlace .tcGlyph{width:22px;height:22px}
 #tour .tcBody button:focus-visible{outline-offset:-2px;box-shadow:none}

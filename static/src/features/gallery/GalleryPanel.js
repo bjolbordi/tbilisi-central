@@ -39,24 +39,36 @@ export function GalleryPanel({ viewer }) {
     if (el) el.parentNode.scrollTo({ left: el.offsetLeft - el.parentNode.clientWidth / 2 + el.offsetWidth / 2, behavior: reduced.matches ? 'instant' : 'smooth' });
   }, [index]);
 
+  const picture = useRef(null);
   const swipe = useRef(null);
-  const onPointerDown = (e) => {
-    swipe.current = { x: e.clientX, y: e.clientY, id: e.pointerId };
-    e.currentTarget.setPointerCapture(e.pointerId);
-  };
-  const onPointerUp = (e) => {
-    const from = swipe.current;
-    if (from?.id !== e.pointerId) return;
-    swipe.current = null;
-    const dx = e.clientX - from.x;
-    const dy = e.clientY - from.y;
-    if (Math.abs(dx) > Math.max(40, Math.abs(dy))) viewer.step(-Math.sign(dx));
-  };
+  useEffect(() => {
+    const el = picture.current;
+    const down = (e) => {
+      swipe.current = { x: e.clientX, y: e.clientY, id: e.pointerId };
+      el.setPointerCapture(e.pointerId);
+    };
+    const up = (e) => {
+      const from = swipe.current;
+      if (from?.id !== e.pointerId) return;
+      swipe.current = null;
+      const dx = e.clientX - from.x;
+      const dy = e.clientY - from.y;
+      if (Math.abs(dx) > Math.max(40, Math.abs(dy))) viewer.step(-Math.sign(dx));
+    };
+    const cancel = () => { swipe.current = null; };
+    el.addEventListener('pointerdown', down);
+    el.addEventListener('pointerup', up);
+    el.addEventListener('pointercancel', cancel);
+    return () => {
+      el.removeEventListener('pointerdown', down);
+      el.removeEventListener('pointerup', up);
+      el.removeEventListener('pointercancel', cancel);
+    };
+  }, [viewer]);
 
   const shownPic = onShow ? gallery[onShow.index] : null;
   return h(Fragment, null,
-    h('div', { id: 'picture', style: shownPic ? { '--photo': cssUrl(shownPic.src) } : undefined,
-      onPointerDown, onPointerUp, onPointerCancel: () => { swipe.current = null; } },
+    h('div', { id: 'picture', ref: picture, style: shownPic ? { '--photo': cssUrl(shownPic.src) } : undefined },
     shownPic ? h('img', { key: onShow.index, ref: large, src: shownPic.src, alt: shownPic.alt || site.name }) : null),
     h('div', { className: 'controls' },
       h('button', { 'data-full': '', 'aria-label': t['gallery.fullAria'], 'aria-pressed': expanded, onClick: () => viewer.expand(!expanded) },
@@ -67,6 +79,6 @@ export function GalleryPanel({ viewer }) {
     h('p', { id: 'caption', 'aria-live': 'polite' }, pic.caption || pic.alt || ''),
     h('div', { className: 'strip' },
       gallery.map((item, i) => h('button', { key: i, 'data-image': i, 'aria-label': fill(t['gallery.photoN'], { n: i + 1 }), 'aria-pressed': i === index, ref: i === index ? thumb : null, onClick: () => viewer.show(i) },
-        h('img', { alt: '', src: item.src })))),
+        h('img', { alt: '', loading: 'lazy', decoding: 'async', src: item.src })))),
     h('p', null, t['gallery.note']));
 }

@@ -2,17 +2,17 @@
 .brand svg{filter:drop-shadow(0 3px 10px #ffbe2528)}
 small:before{box-shadow:0 0 0 4px #ffdb6328}
 nav{background:#07183183;box-shadow:inset 0 1px #fff1,0 8px 28px #00122817}
-nav svg,nav button:hover svg,.location svg{color:var(--mint)}
+nav svg,.location svg{color:var(--mint)}@media(hover:hover){nav button:hover svg{color:var(--mint)}}
 .menu,.pill,.c1 .pill{background:#fff9e8}
-.menu:hover,.pill:hover{background:var(--mint);color:var(--deep)}
-.pill svg,.pass small,.pass svg,.pass a:hover{color:#754706}
+@media(hover:hover){.menu:hover,.pill:hover{background:var(--mint);color:var(--deep)}}
+.pill svg,.pass small,.pass svg{color:#754706}@media(hover:hover){.pass a:hover{color:#754706}}
 .s3 aside{background:#fff9ebfa}
 .pass a:last-child{border-color:#93651d88}
 #enter .round{border-color:#ffdb6399}
 #stage>.tourBtn,.tourBtn{background:linear-gradient(115deg,#ffec93,#ffd139 53%,#ffc322);color:#101d33;border:1px solid #ffe899;box-shadow:inset 0 1px #fff8,0 10px 28px #070e2366,0 0 0 5px #f9cb441c;border-radius:21px;padding:6px 26px 6px 15px;gap:13px;font-size:19px}
 .tourBtn svg.pavilion{background:none;width:54px;height:50px;color:#13213a;padding:0;border-radius:0;overflow:visible;transform:none}
 .pavilion .roof{transition:transform .5s var(--ease)}
-.tourBtn:is(:hover,:focus-visible) .roof{transform:translateY(-5px)}
+.tourBtn:focus-visible .roof{transform:translateY(-5px)}@media(hover:hover){.tourBtn:hover .roof{transform:translateY(-5px)}}
 .tourBtn span{border-left:1px solid #79500c52;padding-left:15px}
 #panel{max-width:100%;background:radial-gradient(ellipse at top right,#1a3554,#0c1d35 68%);border:0}
 #panel[open]{animation:unfold .34s var(--ease);transform-origin:right center}
@@ -23,12 +23,12 @@ nav svg,nav button:hover svg,.location svg{color:var(--mint)}
 .menuGrid{grid-template-columns:minmax(0,41fr) minmax(0,59fr)}
 .destinations{grid-template-columns:minmax(0,1fr)}
 .menuGrid,.destinations,.route,.route span,.panelFoot>*{min-width:0}
-.route,.route:hover,.route:focus-visible{transform:none;border-radius:14px}
+.route,.route:focus-visible{transform:none;border-radius:14px}@media(hover:hover){.route:hover{transform:none;border-radius:14px}}
 .routeIcon{background:#ffda610b;border-color:#ffda6144;flex:none}
 .route em,.panelFoot{color:#c4d1e1}
 .route sub{padding-right:4px}
 .previewPic span{color:#fff6d6}
-#panel a:hover,.route:hover,.route:focus-visible{background:#fff3cd0a}
+.route:focus-visible{background:#fff3cd0a}@media(hover:hover){#panel a:hover,.route:hover{background:#fff3cd0a}}
 #panel[data-panel=shops]{width:min(570px,100%)}
 .field:focus-within{box-shadow:0 0 0 3px #ffd46733}
 #results summary{padding:12px 2px;gap:15px;font-size:16px;font-weight:600}
@@ -55,7 +55,7 @@ nav svg,nav button:hover svg,.location svg{color:var(--mint)}
 #picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:none;border-radius:0;user-select:none;-webkit-user-drag:none}
 [data-panel=gallery] .controls{margin-top:12px}
 [data-full]{font-size:14px;color:var(--mint);padding:0 16px;border:1px solid #ffda6177;border-radius:30px;gap:9px}
-[data-full]:hover{background:var(--mint);color:var(--deep)}
+@media(hover:hover){[data-full]:hover{background:var(--mint);color:var(--deep)}}
 #counter{margin-left:auto;font:500 14px Arial;letter-spacing:.08em;white-space:nowrap}
 #caption{margin:9px 0 0;min-height:2.9em;font-size:14px;line-height:1.45}
 .strip{flex:none;margin:0;overscroll-behavior-x:contain}
@@ -126,7 +126,7 @@ nav svg,nav button:hover svg,.location svg{color:var(--mint)}
 .wideView .controls{position:absolute;inset:0 max(14px,env(safe-area-inset-right));pointer-events:none;justify-content:space-between;margin:0}
 .wideView .controls button,.wideView #counter,.wideView #caption{background:#09192ec9;border:1px solid #ffffff4a;backdrop-filter:blur(14px);box-shadow:0 3px 14px #0011282b}
 .wideView .controls button{pointer-events:auto;color:white}
-.wideView .controls button:hover{background:var(--mint);color:var(--deep)}
+@media(hover:hover){.wideView .controls button:hover{background:var(--mint);color:var(--deep)}}
 .wideView [data-full]{position:absolute;right:0;top:max(16px,env(safe-area-inset-top))}
 .wideView #counter{position:absolute;display:flex;align-items:center;left:0;top:max(16px,env(safe-area-inset-top));padding:0 18px;border-radius:24px;height:44px;color:white}
 .wideView #caption{position:absolute;display:block;inset:auto auto max(16px,env(safe-area-inset-bottom)) 50%;transform:translateX(-50%);width:max-content;max-width:92%;margin:0;min-height:0;border-radius:22px;padding:9px 16px;color:white;text-align:center;pointer-events:none}
