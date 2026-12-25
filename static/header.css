@@ -1,0 +1,58 @@
+.eaves{--h:84px;--slot:9px;--slant:clamp(12px,2.4vw,46px);--stone:#27456a;--shade:#10253f;top:0;left:0;right:0;height:var(--h);padding:0 var(--pad) var(--slot);gap:6px;transition:height .45s var(--ease)}
+.eaves[data-moved]{--h:70px}
+.eaves>*{position:relative;z-index:2}
+.eaves .slab{position:absolute;z-index:1;inset:0;clip-path:polygon(0 0,100% 0,calc(100% - var(--slant)) 100%,var(--slant) 100%);
+ background:repeating-linear-gradient(90deg,transparent 0 117px,#071b3352 0 118px),linear-gradient(#0c1d35fa,var(--shade) 45%,var(--stone))}
+.eaves .slab:after{content:"";position:absolute;inset:auto 0 0;height:2px;background:var(--mint)}
+.eaves .windows{position:absolute;inset:auto 0 2px;height:calc(var(--slot) - 2px);overflow:hidden;
+ background:repeating-linear-gradient(90deg,transparent 0 208px,#ffd87366 0 224px,transparent 0 464px,#ffd87340 0 496px,transparent 0 720px),#3a5f8a;
+ -webkit-mask:repeating-linear-gradient(90deg,#000 0 12px,transparent 0 16px);mask:repeating-linear-gradient(90deg,#000 0 12px,transparent 0 16px)}
+.eaves .light{position:absolute;inset:0 auto 0 0;width:var(--w,96px);background:linear-gradient(90deg,#ffc93a,#ffe69a);transform:translateX(var(--x,0));transition:transform .62s var(--ease),width .62s var(--ease)}
+.eaves .glow{position:absolute;z-index:0;top:calc(100% - 3px);left:0;width:var(--w,96px);height:34px;pointer-events:none;background:radial-gradient(50% 100% at 50% 0,#ffda6170,transparent);transform:translateX(var(--x,0));transition:transform .62s var(--ease),width .62s var(--ease)}
+.eaves .brand svg{transition:transform .4s var(--ease)}
+.eaves .brand:hover{color:#fff}
+.eaves .brand:hover svg{transform:translateY(-2px)}
+.eaves nav{display:flex;align-self:stretch;gap:0;padding:0;margin:0 auto 0 0;left:auto;transform:none;background:none;border:0;border-radius:0;box-shadow:none;backdrop-filter:none}
+.eaves nav button{height:100%;padding:3px clamp(14px,1.9vw,34px) 0;border-radius:0;font-size:16px;font-weight:600;letter-spacing:-.01em;color:#fff}
+.eaves nav button:hover,.eaves nav button:focus-visible{background:none;color:#fff}
+.eaves nav button[aria-current]{color:var(--mint)}
+.eaves nav button:focus-visible{outline-offset:-8px;border-radius:14px}
+.eaves nav button+button:before{content:"";position:absolute;left:0;top:50%;height:16px;width:1px;margin-top:-7px;background:#ffffff2e}
+.eaves .round{width:44px;height:44px;border:0;background:none;backdrop-filter:none;flex:none}
+.eaves .round:hover{background:#ffffff1c;color:var(--mint);transform:none}
+.eaves .lang{display:flex;font-size:13px}
+.eaves .menu{position:relative;isolation:isolate;height:48px;margin-left:10px;padding:0 26px 0 22px;border-radius:0;background:none;color:var(--deep);flex:none;font-size:15px}
+.eaves .menu:before{content:"";position:absolute;z-index:-1;inset:0;background:#fff9e8;clip-path:polygon(0 0,100% 0,calc(100% - 11px) 100%,11px 100%);transition:background .25s}
+.eaves .menu:hover{background:none;transform:none}
+.eaves .menu:hover:before{background:var(--mint)}
+.eaves .sign{position:absolute;z-index:0;top:100%;left:0;width:392px;height:148px;margin-left:-196px;overflow:hidden;cursor:pointer;visibility:hidden;pointer-events:none;
+ clip-path:polygon(0 0,100% 0,calc(100% - 26px) 100%,26px 100%);background:linear-gradient(var(--shade),#1c3757);
+ transform:translate(var(--sign,50vw),-101%);transition:transform .38s var(--ease),visibility 0s .38s}
+.eaves .sign[data-on]{visibility:visible;pointer-events:auto;transform:translate(var(--sign,50vw),0);transition:transform .42s var(--ease),visibility 0s}
+.eaves .sign:after{content:"";position:absolute;inset:auto 0 0;height:2px;background:var(--mint)}
+.eaves .plate{position:absolute;inset:0;display:flex;animation:plateIn .35s ease-out}
+.eaves .plate[hidden]{display:none}
+@keyframes plateIn{from{opacity:0}}
+.eaves .plate img{width:46%;height:100%;object-fit:cover;-webkit-mask:linear-gradient(90deg,#000 62%,transparent);mask:linear-gradient(90deg,#000 62%,transparent)}
+.eaves .plate p{flex:1;min-width:0;align-self:center;padding:0 40px 4px 10px;font-size:14px;line-height:1.4}
+.eaves .plate b{display:block;margin-bottom:4px;font-size:27px;line-height:1.1;letter-spacing:-.02em;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mint)}
+.eaves .plate span{display:block;font-weight:600}
+.eaves .plate em{display:block;margin-top:5px;font-size:12px;font-style:normal;color:#c8d6e6}
+@media(min-width:1240px){.eaves nav{position:absolute;left:50%;height:calc(100% - var(--slot));margin:0;transform:translateX(-50%)}}
+@media(max-width:899px){
+ .eaves nav,.eaves .sign{display:none}
+ .eaves{--h:74px}
+ .eaves[data-moved]{--h:66px}
+}
+@media(max-width:700px){
+ .eaves{--h:68px;--slot:8px;gap:2px}
+ .eaves[data-moved]{--h:62px}
+ .eaves .menu{height:44px;margin-left:6px;padding:0 18px 0 16px;gap:7px;font-size:14px}
+ .eaves .menu:before{clip-path:polygon(0 0,100% 0,calc(100% - 8px) 100%,8px 100%)}
+}
+@media(max-width:359px){.eaves .lang{display:none}}
+@media(max-height:560px){
+ .eaves,.eaves[data-moved]{--h:56px;--slot:7px}
+ .eaves .menu{height:40px;min-height:40px}
+}
+@media(forced-colors:active){.eaves .menu{border:1px solid ButtonText}.eaves nav button[aria-current]{text-decoration:underline}}
